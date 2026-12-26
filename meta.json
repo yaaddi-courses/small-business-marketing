@@ -1,0 +1,56 @@
+{
+  "id": "7c4e19a2b6d3",
+  "title": "Marketing for Small Business",
+  "description": "How marketing works today when you run a small business: know your customer, shape your message, get found in search and AI answers, use social, email and ads, and measure what works. No marketing background needed.",
+  "image": "cover.png",
+  "file": "small-business-marketing.yaaddi",
+  "yaaddiFile": "small-business-marketing.yaaddi",
+  "minAppVersion": "1.2.0",
+  "version": "1.0.0",
+  "tags": [
+    "marketing",
+    "small-business",
+    "social-media",
+    "seo",
+    "beginner"
+  ],
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-24",
+      "notes": "Initial release: 30 decks, 103 packs, exam questions and Learn more articles."
+    }
+  ],
+  "toc": [
+    "Marketing Today",
+    "Your Ideal Customer",
+    "Customer Research",
+    "The Customer Journey",
+    "Positioning",
+    "Brand",
+    "Offers and Pricing",
+    "Words That Sell",
+    "Your Marketing Plan",
+    "Your Website",
+    "Search Basics",
+    "Pages That Rank",
+    "Local Search",
+    "Search With AI",
+    "Content Marketing",
+    "Short Video",
+    "Social Media",
+    "Creators and Partners",
+    "Building an Email List",
+    "Emails That Arrive",
+    "Loyalty and Retention",
+    "Reviews and Referrals",
+    "How Online Ads Work",
+    "Search Ads",
+    "Social Ads",
+    "Tracking Results",
+    "Marketing Numbers",
+    "Testing and Improving",
+    "AI Marketing Tools",
+    "Privacy and Honest Marketing"
+  ]
+}

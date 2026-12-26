@@ -1,0 +1,104 @@
+section,deck,pack,level,keywords,terms,kind,main_card_id
+Foundations,Marketing Today,What is marketing?,1,Marketing|Customer value,Marketing|Customer value,teach,2
+Foundations,Marketing Today,"Owned, earned and paid media",1,Owned media|Earned media|Paid media,Owned media|Earned media|Paid media,teach,9
+Foundations,Marketing Today,What changed for small businesses?,1,Fragmented attention|Trust,Fragmented attention,teach,17
+Foundations,Your Ideal Customer,Why not sell to everyone?,1,Target market|Niche,Target market|Niche,teach,24
+Foundations,Your Ideal Customer,What is a customer persona?,1,Persona,Persona,teach,31
+Foundations,Your Ideal Customer,What problem do they have?,1,Pain point|Job to be done,Pain point|Job to be done,teach,37
+Foundations,Customer Research,How do you interview customers?,1,Customer interview|Open question,Customer interview|Open question,teach,45
+Foundations,Customer Research,Where else can you listen?,1,Social listening|Survey,Social listening|Survey,teach,52
+Foundations,Customer Research,How do you study competitors?,2,Competitor|Market gap,Competitor|Market gap,teach,59
+Foundations,The Customer Journey,The stages of buying,1,Awareness|Consideration|Decision,Customer journey|Awareness|Consideration,teach,66
+Foundations,The Customer Journey,What is a marketing funnel?,1,Funnel|Lead,Funnel|Lead,teach,75
+Foundations,The Customer Journey,What happens after the sale?,2,Touchpoint|Flywheel,Touchpoint|Flywheel,teach,82
+Foundations,The Customer Journey,Review: customers,2,Target market|Persona|Pain point|Funnel|Touchpoint,,review,89
+Strategy and Message,Positioning,What is positioning?,2,Positioning|Differentiation,Positioning|Differentiation,teach,97
+Strategy and Message,Positioning,Features or benefits?,1,Feature|Benefit,Feature|Benefit,teach,104
+Strategy and Message,Positioning,Your value proposition,2,Value proposition,Value proposition,teach,111
+Strategy and Message,Brand,What is a brand?,1,Brand|Reputation,Brand|Reputation,teach,117
+Strategy and Message,Brand,Look and voice,2,Brand identity|Brand voice,Brand identity|Brand voice,teach,124
+Strategy and Message,Brand,Why stay consistent?,2,Consistency|Recognition,Brand recognition,teach,131
+Strategy and Message,Brand,Review: positioning and brand,2,Positioning|Benefit|Brand voice,,review,137
+Strategy and Message,Offers and Pricing,What is an offer?,2,Offer|Guarantee,Offer|Guarantee,teach,144
+Strategy and Message,Offers and Pricing,How can price send a message?,2,Value-based pricing|Anchoring,Value-based pricing|Anchoring,teach,151
+Strategy and Message,Offers and Pricing,Discounts and bundles,2,Discount|Bundle|Upselling,Bundle|Upselling,teach,158
+Strategy and Message,Words That Sell,What makes a good headline?,2,Headline|Clarity,Headline,teach,166
+Strategy and Message,Words That Sell,What is a call to action?,2,Call to action,Call to action,teach,172
+Strategy and Message,Words That Sell,Proof and stories,2,Social proof|Testimonial|Story,Social proof|Testimonial,teach,178
+Strategy and Message,Your Marketing Plan,How do you set a goal?,2,SMART goal,SMART goal,teach,186
+Strategy and Message,Your Marketing Plan,Which channels should you use?,2,Channel|Focus,Marketing channel,teach,193
+Strategy and Message,Your Marketing Plan,Budget and calendar,2,Marketing budget|Content calendar,Marketing budget|Content calendar,teach,200
+Strategy and Message,Your Marketing Plan,Review: message and plan,2,Positioning|Value proposition|Brand voice|Call to action|SMART goal,,review,207
+Website and Search,Your Website,What should a home page say?,2,Home page|Mobile-friendly,Mobile-friendly,teach,214
+Website and Search,Your Website,What is a landing page?,2,Landing page|Single goal,Landing page,teach,221
+Website and Search,Your Website,What is conversion rate?,2,Conversion|Conversion rate,Conversion|Conversion rate,teach,228
+Website and Search,Search Basics,How does a search engine work?,2,Search engine|Crawling|Indexing,Crawling|Indexing,teach,235
+Website and Search,Search Basics,What is SEO?,2,SEO|Organic results,SEO|Organic results,teach,243
+Website and Search,Search Basics,What are keywords?,2,Keyword|Search intent,Keyword|Search intent,teach,250
+Website and Search,Pages That Rank,Helpful content,3,Helpful content|E-E-A-T,E-E-A-T,teach,257
+Website and Search,Pages That Rank,Titles and descriptions,3,Title tag|Meta description,Title tag|Meta description,teach,264
+Website and Search,Pages That Rank,Links and speed,3,Backlink|Page speed,Backlink|Page speed,teach,271
+Website and Search,Pages That Rank,Review: your site and SEO,3,Landing page|SEO|Backlink,,review,278
+Website and Search,Local Search,Google Business Profile,2,Google Business Profile|Map results,Google Business Profile,teach,285
+Website and Search,Local Search,What helps you show up nearby?,3,Local SEO|Relevance|Distance|Prominence,Local SEO|Prominence,teach,292
+Website and Search,Local Search,Directories and details,3,Business citation|NAP,NAP|Business citation,teach,302
+Website and Search,Search With AI,What are AI answers?,3,AI Overview|Answer engine,AI Overview|Answer engine,teach,309
+Website and Search,Search With AI,What is a zero-click search?,3,Zero-click search,Zero-click search,teach,316
+Website and Search,Search With AI,How can AI find and cite you?,3,GEO|Direct answer|Structured data,GEO|Structured data,teach,322
+Website and Search,Search With AI,Review: website and search,3,Landing page|Conversion rate|Search intent|Google Business Profile|AI Overview,,review,331
+Content and Social,Content Marketing,What is content marketing?,2,Content marketing|Useful first,Content marketing,teach,339
+Content and Social,Content Marketing,Content for each stage,2,How-to guide|Comparison|Case study|Lead magnet,Case study|Lead magnet,teach,346
+Content and Social,Content Marketing,"Make once, use many times",3,Repurposing|Evergreen content,Repurposing|Evergreen content,teach,356
+Content and Social,Short Video,Why short video?,2,Short-form video|Vertical video,Short-form video,teach,363
+Content and Social,Short Video,The first seconds,3,Hook|Watch time,Hook|Watch time,teach,370
+Content and Social,Short Video,Simple to film,3,Sound and captions|Behind the scenes,Captions,teach,377
+Content and Social,Social Media,How do feeds pick posts?,2,Algorithm|Feed|Organic reach,Algorithm|Organic reach,teach,384
+Content and Social,Social Media,What does engagement mean?,2,Engagement|Vanity metric,Engagement|Vanity metric,teach,392
+Content and Social,Social Media,How do you build community?,3,Community|Replying,Community,teach,399
+Content and Social,Social Media,"Review: content, video and feeds",3,Content marketing|Short-form video|Engagement,,review,406
+Content and Social,Creators and Partners,What is influencer marketing?,3,Creator|Micro-influencer,Influencer marketing|Micro-influencer,teach,414
+Content and Social,Creators and Partners,User-generated content,3,User-generated content,User-generated content,teach,421
+Content and Social,Creators and Partners,Partnerships and disclosure,3,Co-marketing|Disclosure,Co-marketing|Disclosure,teach,427
+Content and Social,Creators and Partners,Events and offline marketing,3,Local event|Printed signs,Offline marketing,teach,434
+Content and Social,Creators and Partners,Review: content and social,3,Content marketing|Hook|Algorithm|Engagement|Disclosure,,review,441
+Keeping Customers,Building an Email List,Why own a list?,2,Email list|Permission,Email marketing|Opt-in,teach,448
+Keeping Customers,Building an Email List,How do people join?,2,Signup form|Welcome email,Welcome email,teach,456
+Keeping Customers,Building an Email List,Segments,3,Segmentation|Personalization,Segmentation|Personalization,teach,463
+Keeping Customers,Emails That Arrive,Subject lines and clicks,3,Subject line|Click-through rate,Subject line|Click-through rate,teach,470
+Keeping Customers,Emails That Arrive,Automated emails,3,Automation|Abandoned cart,Marketing automation|Abandoned cart,teach,477
+Keeping Customers,Emails That Arrive,Deliverability and unsubscribing,3,Deliverability|Unsubscribe|Spam complaint,Deliverability|Email authentication,teach,484
+Keeping Customers,Emails That Arrive,Review: email that works,3,Opt-in|Subject line|Deliverability,,review,493
+Keeping Customers,Loyalty and Retention,Why keep customers?,2,Retention|Churn,Retention|Churn,teach,499
+Keeping Customers,Loyalty and Retention,Loyalty programs,3,Loyalty program|Reward,Loyalty program,teach,507
+Keeping Customers,Loyalty and Retention,Listening after the sale,3,Feedback|Net Promoter Score,Net Promoter Score,teach,513
+Keeping Customers,Reviews and Referrals,How do you ask for reviews?,2,Asking for reviews|Timing,Online review,teach,520
+Keeping Customers,Reviews and Referrals,How do you handle a bad review?,3,Calm reply|Fix offline,Review response,teach,527
+Keeping Customers,Reviews and Referrals,Referral programs,3,Word of mouth|Referral program,Word of mouth|Referral program,teach,535
+Keeping Customers,Reviews and Referrals,Review: keeping customers,3,Opt-in|Segmentation|Deliverability|Retention|Referral program,,review,542
+Paid Advertising,How Online Ads Work,When should you buy ads?,3,Advertising|Ad budget,Ad campaign,teach,549
+Paid Advertising,How Online Ads Work,How do you pay?,3,Cost per click|Cost per thousand,CPC|CPM|Impression,teach,556
+Paid Advertising,How Online Ads Work,What is an ad auction?,4,Ad auction|Bid|Ad quality,Ad auction|Bid,teach,565
+Paid Advertising,Search Ads,What is pay-per-click?,3,Pay-per-click|Sponsored result,PPC|Broad match|Exact match,teach,573
+Paid Advertising,Search Ads,Match types,4,Broad match|Exact match,Keyword match type,teach,580
+Paid Advertising,Search Ads,Negative keywords,4,Negative keyword,Negative keyword,teach,588
+Paid Advertising,Social Ads,Who sees your ad?,3,Audience targeting|Lookalike audience,Audience targeting|Lookalike audience,teach,594
+Paid Advertising,Social Ads,What is ad creative?,4,Ad creative|Ad fatigue,Ad creative|Ad fatigue,teach,601
+Paid Advertising,Social Ads,What is retargeting?,4,Retargeting|Frequency,Retargeting|Ad frequency,teach,608
+Paid Advertising,Social Ads,Review: online ads,4,CPC|Negative keyword|Retargeting,,review,615
+"Measure, Tools and Rules",Tracking Results,What should you track?,3,Metric|KPI,KPI|Web analytics,teach,623
+"Measure, Tools and Rules",Tracking Results,Tagging your links,4,UTM parameters|Traffic source,UTM parameters,teach,630
+"Measure, Tools and Rules",Tracking Results,What is attribution?,4,Attribution|Last click,Attribution|Last click,teach,637
+"Measure, Tools and Rules",Marketing Numbers,What does a customer cost?,3,Customer acquisition cost,Customer acquisition cost,teach,644
+"Measure, Tools and Rules",Marketing Numbers,What is a customer worth?,4,Lifetime value|Margin,Customer lifetime value|Gross margin,teach,650
+"Measure, Tools and Rules",Marketing Numbers,Return on spending,4,ROI|ROAS,ROI|ROAS,teach,658
+"Measure, Tools and Rules",Marketing Numbers,Review: tracking and numbers,4,UTM parameters|Attribution|Customer acquisition cost|ROAS,,review,666
+"Measure, Tools and Rules",Testing and Improving,What is an A/B test?,4,A/B test|One change,A/B test,teach,673
+"Measure, Tools and Rules",Testing and Improving,Can you trust the result?,4,Sample size|Random chance,Sample size,teach,680
+"Measure, Tools and Rules",Testing and Improving,Fixing the leaks,4,Funnel analysis|Friction,Friction|Conversion rate optimization,teach,687
+"Measure, Tools and Rules",AI Marketing Tools,What can AI help with?,3,Generative AI|Draft,Generative AI,teach,694
+"Measure, Tools and Rules",AI Marketing Tools,How do you prompt it?,3,Prompt|Context,Prompt,teach,701
+"Measure, Tools and Rules",AI Marketing Tools,What must you check?,4,Fact check|Customer data|Chatbot,Hallucination|Chatbot,teach,708
+"Measure, Tools and Rules",Privacy and Honest Marketing,Consent and data,3,Consent|Personal data|First-party data,Consent|Personal data|First-party data,teach,717
+"Measure, Tools and Rules",Privacy and Honest Marketing,Cookies and tracking,4,Cookie|Third-party cookie,Cookie|Third-party cookie,teach,726
+"Measure, Tools and Rules",Privacy and Honest Marketing,Honest claims,4,Misleading claim|Fake review|Email law,Misleading claim,teach,733
+"Measure, Tools and Rules",Privacy and Honest Marketing,"Review: testing, AI and trust",4,A/B test|Generative AI|Hallucination|Consent|Fake review,,review,741

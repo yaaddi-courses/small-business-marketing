@@ -1,0 +1,801 @@
+id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,explanation
+1,1,true_false,preview,2,Marketing helps the right people find you.,,true,,,True. It connects people who need help with what you do.
+2,1,multiple_choice,main,,What is marketing?,Helping buyers choose|Designing logos|Counting sales,0,,,Marketing finds people you help and shows customer value. Designing logos is one design task; counting sales only measures results.
+3,1,select_blank,exercise,2,Customer value weighs gain against ___.,speed|cost|habit,1,,,"Buyers compare what they get with what they pay in money, time and effort."
+4,1,multiple_choice,exercise,2,Who decides your customer value?,The seller|The advertiser|The buyer,2,,,The buyer judges value by paying. A seller or advertiser can only suggest it.
+5,1,multiple_choice,exercise,2,Which raises customer value?,Saving time|Raising effort|Slower service,0,,,Saving time adds gain. Raising effort and slower service add cost.
+6,1,match_pairs,exercise,2,Match each term to its meaning.,Marketing↔Finding people to help|Customer value↔Gain versus cost,,,,Marketing is the activity; customer value is why someone buys.
+7,1,multi_select,exercise,2,Which are marketing tasks?,Running payroll|Learning needs|Explaining services|Ordering stock,1|2,,,Marketing covers understanding people and showing them why to choose you.
+8,1,true_false,preview,9,"Media is owned, earned or paid.",,true,,,"True. You own it, others give it, or you buy it."
+9,1,multiple_choice,main,,Which is owned media?,News story|Your website|Bought advert,1,,,Your website is owned. A news story is earned media; a bought advert is paid media.
+10,1,select_blank,exercise,9,Reviews from customers are ___ media.,owned|paid|earned,2,,,"Others give this attention freely, so you earned it."
+11,1,multiple_choice,exercise,9,Which is paid media?,Online advert|Customer review|Your blog,0,,,You pay for adverts. A customer review is earned; your blog is owned.
+12,1,select_blank,exercise,9,Your email list is ___ media.,earned|owned|paid,1,,,You control it and can reach it directly.
+13,1,multiple_choice,exercise,9,Which gives you most control?,Earned media|Paid media|Owned media,2,,,You run owned media. Earned media depends on others; paid media follows the platform's rules.
+14,1,match_pairs,exercise,9,Match the media type.,Owned media↔Your own website|Earned media↔News mention|Paid media↔Search advert,,,,"Own it, earn it or pay for it."
+15,1,multi_select,exercise,9,Which are earned media?,Own newsletter|Press story|Shared recommendation|Sponsored post,1|2,,,Earned attention comes from other people without payment.
+16,1,true_false,preview,17,People now split their attention widely.,,true,,,"True. Phones, apps and sites all compete for time."
+17,1,multiple_choice,main,,What does fragmented attention mean?,Divided focus|Falling demand|Higher prices,0,,,"Divided focus: time is split across apps, so trust matters. It isn't falling demand or higher prices."
+18,1,select_blank,exercise,17,"With many choices, buyers reward ___.",volume|trust|novelty,1,,,Trust helps a small business stand out from strangers online.
+19,1,multiple_choice,exercise,17,What builds trust fastest?,Bigger discounts|Bolder claims|Keeping promises,2,,,Keeping promises proves you're reliable. Bigger discounts and bolder claims don't.
+20,1,multiple_choice,exercise,17,Best answer to fragmented attention?,Focus narrowly|Join everything|Post constantly,0,,,Do a few places well. Trying to join everything or post constantly spreads you thin.
+21,1,multi_select,exercise,17,What can build trust?,Clear prices|Hidden fees|Fake urgency|Real reviews,3|0,,,Honest signals help people feel safe buying.
+22,1,select_blank,exercise,17,Fragmented attention means many competing ___.,sellers|screens|budgets,1,,,Each app and screen takes a share of people's time.
+23,2,true_false,preview,24,Your target market is who you serve.,,true,,,True. A niche is a smaller group with a shared need.
+24,2,multiple_choice,main,,What is a target market?,Every adult|Current customers|Chosen buyers,2,,,The buyers you choose. Every adult is too broad; current customers are only some.
+25,2,select_blank,exercise,24,A small shared-need group is a ___.,niche|whole market|price list,0,,,A niche is narrow enough to speak to directly.
+26,2,multiple_choice,exercise,24,Which is a niche?,Food|Vegan wedding cakes|Shopping,1,,,Vegan wedding cakes name a specific group. Food and shopping are huge categories.
+27,2,multiple_choice,exercise,24,Why choose a target market?,Lower quality|Wider messages|Sharper messages,2,,,Knowing buyers sharpens your message. It doesn't aim at lower quality or wider messages.
+28,2,select_blank,exercise,24,Dog owners in one town are a ___.,target market|price list|logo,0,,,It is a chosen group of likely buyers.
+29,2,multi_select,exercise,24,Which describe a niche?,Gluten-free bakery|All shoppers|Everyone online|Left-handed lessons,3|0,,,Each correct pick is a niche: a narrow group with a shared need.
+30,2,true_false,preview,31,A persona describes a typical buyer.,,true,,,True. It is a short profile based on real facts.
+31,2,multiple_choice,main,,What is a customer persona?,A celebrity|Buyer profile|Sales script,1,,,A made-up typical profile. It isn't a celebrity or a sales script.
+32,2,select_blank,exercise,31,A good persona rests on real ___.,opinions|hopes|facts,2,,,Interviews and sales data keep it honest.
+33,2,multiple_choice,exercise,31,What belongs in a persona?,Buyer worries|Your costs|Staff roles,0,,,A persona records buyer worries. Your costs and staff roles describe your business.
+34,2,multiple_choice,exercise,31,Why use a persona?,Replace research|Write personally|Set prices,1,,,It helps you write to someone. It doesn't replace research or set prices.
+35,2,multi_select,exercise,31,Good persona sources?,Friends' hunches|Buyer talks|Sales records|Owner's guess,1|2,,,Real evidence makes the profile useful.
+36,2,true_false,preview,37,A pain point is a problem worth fixing.,,true,,,True. The job to be done is the progress buyers want.
+37,2,multiple_choice,main,,What is a pain point?,Price tag|Sales target|Bothersome problem,2,,,A problem worth solving. A price tag shows cost; a sales target is your goal.
+38,2,select_blank,exercise,37,Buyers hire products for a ___ to be done.,job|price|sale,0,,,The job to be done is the progress a person wants.
+39,2,multiple_choice,exercise,37,Which is a pain point?,Free delivery|Long queues|Late opening,1,,,Long queues frustrate. Free delivery pleases; late opening may suit night visitors.
+40,2,multiple_choice,exercise,37,A drill buyer's job to be done?,Own drills|Read manuals|Make holes,2,,,The buyer wants holes. Wanting to own drills or read manuals is rare.
+41,2,select_blank,exercise,37,Losing hours on invoices is a ___ point.,pain|gain|selling,0,,,It bothers someone enough to seek a fix.
+42,2,match_pairs,exercise,37,Match each term to its example.,Pain point↔Parking is impossible|Job to be done↔Get lunch quickly,,,,"One is the frustration, the other the wanted progress."
+43,2,order,exercise,37,Order from problem to purchase.,Feel the problem|Look for fixes|Pick one,,,,"The frustration comes first, then the search, then the choice."
+44,3,true_false,preview,45,An open question in a customer interview gets stories.,,true,,,True. A yes-or-no question gets very little.
+45,3,multiple_choice,main,,Which is an open question?,Like it?|Why here?|Cheap enough?,1,,,"""Why here?"" invites a story. ""Like it?"" and ""Cheap enough?"" get yes or no. Interview soon after purchase."
+46,3,select_blank,exercise,45,A customer interview mostly means ___.,pitching|persuading|listening,2,,,"You are there to learn, so let the buyer talk."
+47,3,multiple_choice,exercise,45,Best time for a customer interview?,Soon after|Next year|Before trying,0,,,"Ask while memory is fresh. Next year is too late; before trying, there's no experience."
+48,3,multiple_choice,exercise,45,Which is a closed question?,What happened?|Easy enough?|Why then?,1,,,"""Easy enough?"" invites yes or no. ""What happened?"" and ""Why then?"" invite stories."
+49,3,select_blank,exercise,45,An open question often starts with ___.,is|did|how,2,,,How and what invite longer answers.
+50,3,multi_select,exercise,45,Good customer interview habits?,Defend prices|Steer answers|Want examples|Stay quiet,2|3,,,Room to talk brings honest detail.
+51,3,true_false,preview,52,Social listening watches what people say online.,,true,,,True. A survey instead asks many people the same questions.
+52,3,multiple_choice,main,,What is social listening?,Reading comments|Calling everyone|Posting more,0,,,Listening means reading comments. Calling everyone and posting more are your talking.
+53,3,select_blank,exercise,52,The same questions to many people: a ___.,refund|survey|review,1,,,A survey makes answers easy to compare.
+54,3,multiple_choice,exercise,52,Which makes a survey better?,Fifty questions|Trick wording|Few questions,2,,,Few questions get honest replies. Fifty questions tire people; trick wording skews answers.
+55,3,multiple_choice,exercise,52,Where can social listening happen?,Public groups|Phone calls|Paper receipts,0,,,Read public groups. Phone calls are conversations; paper receipts hold no opinions.
+56,3,multi_select,exercise,52,Survey questions should be?,Short|Neutral|Slanted|Confusing,0|1,,,Neutral wording avoids pushing an answer.
+57,3,select_blank,exercise,52,Complaints found online can reveal unmet ___.,profits|needs|prices,1,,,Repeated frustrations point to something people want.
+58,3,true_false,preview,59,A competitor is another choice buyers have.,,true,,,True. A market gap is a need served badly or not at all.
+59,3,multiple_choice,main,,What is a competitor?,Loyal customer|Your supplier|Another choice,2,,,Another way to meet the need. A loyal customer buys; your supplier sells to you.
+60,3,select_blank,exercise,59,A badly served need is a market ___.,gap|list|fee,0,,,A gap may be room for your business.
+61,3,multiple_choice,exercise,59,Competitor to a cinema?,Ticket supplier|Home streaming|Popcorn maker,1,,,Home streaming fills the same evening. A ticket supplier or popcorn maker helps cinemas.
+62,3,multiple_choice,exercise,59,How can you find a market gap?,Copy prices|Ignore reviews|Read complaints,2,,,Complaints reveal unmet needs. Copy prices and you match rivals; ignore reviews and you miss clues.
+63,3,multi_select,exercise,59,What to compare about a competitor?,Staff gossip|Prices|Public complaints|Private salaries,1|2,,,Compare each competitor on public facts that affect a buyer's choice.
+64,3,select_blank,exercise,59,A new competitor changes your buyers' ___.,choices|budget|costs,0,,,They now have one more option.
+65,4,true_false,preview,66,Buyers move from awareness to decision.,,true,,,"True. In between, they consider the options."
+66,4,multiple_choice,main,,First step in the customer journey?,Decision|Awareness|Payment,1,,,"The customer journey starts with awareness, then consideration, then decision. Payment is later."
+67,4,select_blank,exercise,66,Comparing choices is the ___ stage.,awareness|delivery|consideration,2,,,The buyer is weighing options.
+68,4,order,exercise,66,Order the buying stages.,Awareness|Consideration|Decision,,,,"Notice, compare, then choose."
+69,4,multiple_choice,exercise,66,Someone first sees your van.,Awareness|Consideration|Decision,0,,,This is awareness: they just learned you exist. Consideration means comparing; decision means choosing.
+70,4,multiple_choice,exercise,66,Someone books an appointment.,Awareness|Decision|Consideration,1,,,Booking is a decision. Awareness and consideration come before it.
+71,4,select_blank,exercise,66,"After awareness, buyers usually ___ options.",deliver|refund|compare,2,,,"They compare options in consideration, then decide. Delivering and refunding are things a seller does."
+72,4,match_pairs,exercise,66,Match stage and action.,Awareness↔Sees a poster|Consideration↔Compares two quotes|Decision↔Pays the deposit,,,,Each stage has typical behaviour.
+73,4,multi_select,exercise,66,Which show consideration?,Comparing prices|First glimpse|Paying|Reading reviews,3|0,,,Weighing options is consideration.
+74,4,true_false,preview,75,A funnel narrows from noticing to buying.,,true,,,True. A lead has already shown interest.
+75,4,multiple_choice,main,,What shape is a marketing funnel?,Narrows down|Stays even|Widens downward,0,,,It narrows: fewer remain each step. It neither stays even nor widens downward.
+76,4,select_blank,exercise,75,Someone who asks for a quote is a ___.,rival|lead|refund,1,,,A lead showed interest and can be contacted.
+77,4,multiple_choice,exercise,75,Which person is a lead?,Walked past|Never heard|Left email,2,,,Leaving an email shows interest. Someone who walked past or never heard hasn't.
+78,4,multiple_choice,exercise,75,Why study your funnel?,Find drop-offs|Skip research|Fix prices,0,,,It shows where people drop off. It doesn't let you skip research or fix prices.
+79,4,order,exercise,75,Order from widest to narrowest.,All visitors|Each lead|Buyers,,,,Each step holds fewer people.
+80,4,select_blank,exercise,75,A funnel narrows because people ___.,sign up|drop off|buy more,1,,,Not everyone continues to the next step.
+81,4,true_false,preview,82,A touchpoint is any meeting with your business.,,true,,,True. It happens before and after a sale.
+82,4,multiple_choice,main,,What is a touchpoint?,Price rule|Sales target|Contact moment,2,,,"Any moment of contact. In a flywheel, buyers bring buyers. A price rule or sales target is internal."
+83,4,select_blank,exercise,82,Happy buyers bringing buyers forms a ___.,flywheel|funnel|niche,0,,,The loop keeps turning and gains speed.
+84,4,multiple_choice,exercise,82,Which is a touchpoint?,Secret plan|Delivery note|Internal budget,1,,,Customers see a delivery note. A secret plan or internal budget never reaches them.
+85,4,multiple_choice,exercise,82,What feeds a flywheel?,Higher prices|Cheaper adverts|Delighted customers,2,,,Delighted customers bring others. Higher prices or cheaper adverts don't create that loop.
+86,4,multi_select,exercise,82,Which are touchpoint moments?,Staff training|Bookkeeping|Phone call|Packaging,2|3,,,Customers meet a phone call and packaging. Staff training and bookkeeping happen out of sight.
+87,4,select_blank,exercise,82,Every touchpoint shapes the buyer's ___.,opinion|budget|location,0,,,Each moment adds to what they think of you.
+88,4,true_false,preview,89,Knowing your buyer guides every choice.,,true,,,True. It decides where and how you speak.
+89,4,multiple_choice,main,,What should you define first?,Paid adverts|Target market|Logo color,1,,,Choose the target market first. Paid adverts and logo color come later.
+90,4,multiple_choice,exercise,89,A fact-based typical buyer profile?,Funnel|Survey|Persona,2,,,A persona. A funnel shows buying steps; a survey asks questions.
+91,4,multiple_choice,exercise,89,"""I wait too long"" is a?",Pain point|Touchpoint|Niche,0,,,A pain point. A touchpoint is contact; a niche is a narrow group.
+92,4,match_pairs,exercise,89,Match the term.,"Funnel↔Many notice, few buy|Touchpoint↔Contact moment|Persona↔Typical buyer profile",,,,These describe who buys and how.
+93,4,match_pairs,exercise,89,Match each term to its meaning.,Customer value↔Gain versus cost|Owned media↔You control it|Earned media↔Others give it,,,,"Review: Customer value, Owned media, Earned media and their meanings."
+94,4,match_pairs,exercise,89,Pair each word with its sense.,Paid media↔You buy it|Fragmented attention↔Split across apps|Job to be done↔Wanted progress,,,,"Review: Paid media, Fragmented attention, Job to be done and their meanings."
+95,4,match_pairs,exercise,89,Connect every idea to its description.,Open question↔Invites a story|Social listening↔Reading online comments|Market gap↔Unmet need,,,,"Review: Open question, Social listening, Market gap and their meanings."
+96,5,true_false,preview,97,Positioning is your place in buyers' minds.,,true,,,True. Differentiation is what clearly sets you apart.
+97,5,multiple_choice,main,,What is positioning?,Price level|Mental place|Store location,1,,,A place in buyers' minds. It is more than price level or store location.
+98,5,select_blank,exercise,97,What sets you apart is ___.,distribution|decoration|differentiation,2,,,It gives a reason to pick you.
+99,5,multiple_choice,exercise,97,Which clearly sets a shop apart?,Same-day repair|Friendly service|Fair prices,0,,,Same-day repair is checkable. Friendly service and fair prices are claims everyone makes.
+100,5,multiple_choice,exercise,97,Who holds your positioning?,Your staff|Buyers' minds|Your designer,1,,,Buyers hold it. Your staff and your designer can only influence it.
+101,5,multi_select,exercise,97,Which can set you apart?,"Faster delivery|Saying ""quality""|Copying rivals|Specialist skill",3|0,,,A real difference must be something buyers notice.
+102,5,select_blank,exercise,97,Weak positioning sounds like every ___.,customer|product|competitor,2,,,"Vague positioning sounds like any competitor, not like a customer or a product."
+103,5,true_false,preview,104,A benefit is what the buyer gains.,,true,,,True. A feature is what the thing has.
+104,5,multiple_choice,main,,Which is a benefit?,Restful sleep|Foam layer|Cotton cover,0,,,Restful sleep is the benefit. A foam layer and cotton cover are each a feature.
+105,5,select_blank,exercise,104,"""Waterproof zip"" is a ___.",benefit|feature|refund,1,,,It describes what the product has.
+106,5,multiple_choice,exercise,104,Benefit of a waterproof zip?,Black zip|Metal teeth|Dry laptop,2,,,A dry laptop is the gain. Black zip and metal teeth describe the zip.
+107,5,multiple_choice,exercise,104,What should lead your message?,Benefit|Specification|Company history,0,,,Lead with the benefit. A specification or company history can follow.
+108,5,match_pairs,exercise,104,Match feature to benefit.,Online booking↔Book any time|Free parking↔Easy visits|Long warranty↔Less worry,,,,Each part gives a gain.
+109,5,select_blank,exercise,104,"Ask ""so what?"" to find a ___.",feature|benefit|persona,1,,,"The answer to ""so what?"" is a benefit. A feature describes; a persona is a profile."
+110,5,true_false,preview,111,A value proposition states who gains what.,,true,,,True. It says who you help and what they get.
+111,5,multiple_choice,main,,What is a value proposition?,Price list|Sales goal|Who gains,2,,,It says who gains what. A price list shows costs; a sales goal is internal.
+112,5,select_blank,exercise,111,A value proposition names buyer and ___.,gain|cost|logo,0,,,It says who gains and how.
+113,5,multiple_choice,exercise,111,Best value proposition?,"We sell|Office lunches, on-time|Best ever",1,,,"It names offices and lunches on time. ""We sell"" and ""best ever"" name no buyer or gain."
+114,5,multiple_choice,exercise,111,Where should your value proposition appear?,Hidden footer|Staff handbook|Home page,2,,,Visitors see the home page first. A hidden footer or staff handbook misses them.
+115,5,multi_select,exercise,111,A good value proposition is?,Jargon-filled|Clear|Specific|Vague,1|2,,,People should grasp it in seconds.
+116,6,true_false,preview,117,A brand is what people think and feel.,,true,,,True. Reputation is what they say about your behaviour.
+117,6,multiple_choice,main,,What is a brand?,Public perception|Product list|Company name,0,,,How the public sees you. A product list or company name is only part.
+118,6,select_blank,exercise,117,What others say about you: your ___.,identity|reputation|voice,1,,,It grows from how you behave and deliver.
+119,6,multiple_choice,exercise,117,What shapes reputation most?,Logo design|Slogan length|Actual behaviour,2,,,Actual behaviour. Logo design and slogan length matter far less.
+120,6,multiple_choice,exercise,117,Who owns a brand's meaning?,"Customers, partly|Founders only|Designers only",0,,,Customers share it. Founders or designers only shape signals; they can't dictate feelings.
+121,6,multi_select,exercise,117,What affects your brand?,Product quality|Supplier paperwork|Office rent|Staff manners,3|0,,,"Customers feel product quality and staff manners, not supplier paperwork or office rent."
+122,6,select_blank,exercise,117,A broken promise can harm ___.,recognition|reputation|identity,1,,,Behaviour shapes reputation. Recognition is being known; identity is your look.
+123,6,true_false,preview,124,Brand voice is how your business sounds.,,true,,,"True. Brand identity is your name, look and style."
+124,6,multiple_choice,main,,Which is brand voice?,Green sign|Round logo|Friendly wording,2,,,Voice means wording. A green sign and round logo are visual identity.
+125,6,select_blank,exercise,124,Your logo and colors form brand ___.,identity|voice|value,0,,,They are the visible side of the brand.
+126,6,multiple_choice,exercise,124,Which belongs to brand identity?,Refund policy|Colour palette|Opening hours,1,,,Colour is visual. A refund policy and opening hours are business terms.
+127,6,multiple_choice,exercise,124,A calm clinic's brand voice?,"Rushed, salesy|Sarcastic jokes|Gentle, clear",2,,,"Gentle and clear calms patients. Rushed, salesy talk or sarcastic jokes unsettle them."
+128,6,multi_select,exercise,124,What shows brand identity?,Logo|Packaging style|Profit margin|Staff rota,0|1,,,They are visible signs of who you are.
+129,6,select_blank,exercise,124,Write down your brand voice so staff sound ___.,consistent|formal|clever,0,,,Shared rules keep messages alike.
+130,6,true_false,preview,131,Repeating one style helps people remember.,,true,,,True. Familiar things are easier to recall.
+131,6,multiple_choice,main,,What helps brand recognition most?,Frequent redesigns|Consistency|Varied styles,1,,,Consistency. Frequent redesigns and varied styles make people relearn you.
+132,6,select_blank,exercise,131,Knowing you on sight is brand ___.,reputation|loyalty|recognition,2,,,They identify you without reading much.
+133,6,multiple_choice,exercise,131,Which helps recognition?,Same colors|New colors|Varied names,0,,,Same colors repeat. New colors or varied names break familiarity.
+134,6,multiple_choice,exercise,131,What breaks recognition?,Same wording|Changing looks|Repeat use,1,,,Changing looks. The same wording and repeat use build recognition.
+135,6,multi_select,exercise,131,Where should style match?,Bank statement|Website|Shop sign|Private notes,1|2,,,Customers see the website and shop sign. A bank statement and private notes stay hidden.
+136,6,true_false,preview,137,Clear difference and style work together.,,true,,,True. One says why; the other makes it memorable.
+137,6,multiple_choice,main,,Your place versus other choices?,Brand voice|Price list|Positioning,2,,,Positioning. Brand voice is how you sound; a price list shows costs.
+138,6,multiple_choice,exercise,137,"""Saves an hour daily"" is a?",Benefit|Feature|Logo,0,,,"It states the gain, so a benefit. A feature is what it has; a logo is a mark."
+139,6,multiple_choice,exercise,137,How you sound in writing?,Brand identity|Brand voice|Positioning,1,,,Brand voice. Brand identity covers looks too; positioning is your place in minds.
+140,6,match_pairs,exercise,137,Match each term to its meaning.,Positioning↔Place in minds|Benefit↔What buyer gains|Brand voice↔How you sound,,,,Three parts of a clear message.
+141,6,match_pairs,exercise,137,Tie each idea to its meaning.,Customer journey↔Steps to buying|Consideration↔Comparing options|Flywheel↔Buyers bring buyers,,,,"Review: Customer journey, Consideration, Flywheel and their meanings."
+142,6,match_pairs,exercise,137,Pair each word with its sense.,Touchpoint↔Any contact moment|Differentiation↔Clear difference,,,,"Review: Touchpoint, Differentiation and their meanings."
+143,7,true_false,preview,144,What you sell includes price and terms.,,true,,,True. Extras and conditions change how good it feels.
+144,7,multiple_choice,main,,Which is an offer?,Nice shop|We exist|$30 haircut,2,,,"An offer can carry a guarantee. ""Nice shop"" and ""we exist"" offer nothing to buy."
+145,7,select_blank,exercise,144,A promise to refund is a ___.,guarantee|discount|slogan,0,,,It lowers the buyer's risk.
+146,7,multiple_choice,exercise,144,Why add a guarantee?,Raise prices|Lower risk|Add delay,1,,,It lowers risk. You don't raise prices or add delay for that.
+147,7,multiple_choice,exercise,144,A weak offer usually lacks?,Lower prices|More extras|Clear terms,2,,,Buyers need clear terms. Lower prices or more extras can't replace them.
+148,7,multi_select,exercise,144,What belongs in an offer?,Price|Contents|Profit margins|Rival names,0|1,,,Buyers need both to decide.
+149,7,select_blank,exercise,144,Keep every guarantee you ___.,promise|imply|copy,0,,,A broken one destroys trust.
+150,7,true_false,preview,151,Value-based pricing starts from worth to buyers.,,true,,,True. Anchoring is judging by the first number seen.
+151,7,multiple_choice,main,,Value-based pricing starts from?,Your costs|Buyer's worth|Rival prices,1,,,Start from the buyer's worth. Your costs set a floor; rival prices only compare.
+152,7,select_blank,exercise,151,Judging by the first number is ___.,sorting|discounting|anchoring,2,,,That first figure shapes what seems fair.
+153,7,multiple_choice,exercise,151,$100 beside $60 shows?,Anchoring|Bundling|Targeting,0,,,"$100 anchors judgement, so $60 seems cheaper. Bundling groups items; targeting picks people."
+154,7,multiple_choice,exercise,151,Value-based pricing asks what?,Its cost|Its worth|Rival price,1,,,"It asks its worth to the buyer, not its cost to you or a rival price."
+155,7,multi_select,exercise,151,Honest anchoring uses?,Fake price|Former price|Premium option|Invented price,1|2,,,Made-up anchors mislead people.
+156,7,select_blank,exercise,151,Saving a buyer $500 supports a higher ___.,discount|workload|price,2,,,The result is worth more to them.
+157,7,true_false,preview,158,A bundle groups items into one price.,,true,,,True. Upselling suggests a better version; a discount lowers price.
+158,7,multiple_choice,main,,What is a bundle?,Grouped items|Price cut|Single upgrade,0,,,Items grouped together. A price cut is a discount; a single upgrade is upselling.
+159,7,select_blank,exercise,158,Suggesting a larger size is ___.,discounting|upselling|refunding,1,,,You offer a better version of what they chose.
+160,7,select_blank,exercise,158,Taking 10% off the price is a ___.,bundle|guarantee|discount,2,,,Money off is a discount. A bundle groups items; a guarantee promises a fix.
+161,7,multiple_choice,exercise,158,Which is a bundle?,Wash-wax combo|Single wash|Wash discount,0,,,Wash plus wax is two services. A single wash or wash discount isn't a bundle.
+162,7,select_blank,exercise,158,Constant discounts teach buyers to ___.,hurry|wait|tip,1,,,"With steady discounts, people learn not to pay the full price."
+163,7,multi_select,exercise,158,Good upselling is?,Forced|Actually useful|Clearly priced|Secretly added,1|2,,,"It should help, not trick."
+164,7,select_blank,exercise,158,A bundle should feel like one easy ___.,puzzle|gamble|choice,2,,,It saves the buyer deciding item by item.
+165,8,true_false,preview,166,A headline is the first line people read.,,true,,,True. Clarity helps readers decide fast.
+166,8,multiple_choice,main,,What makes a good headline?,Clarity|Mystery words|Long length,0,,,"Clarity. Mystery words confuse, and long length gets skipped."
+167,8,select_blank,exercise,166,The first line is the ___.,caption|headline|guarantee,1,,,The headline. A caption labels a picture; a guarantee is a promise.
+168,8,multiple_choice,exercise,166,Which headline is clearer?,Morning synergy|Elevate journeys|7am bread,2,,,"""7am bread"" says what you get. ""Morning synergy"" and ""Elevate journeys"" say nothing."
+169,8,multiple_choice,exercise,166,What should a headline promise?,Deliverable things|Guaranteed riches|Vague excitement,0,,,Deliverable things. Guaranteed riches or vague excitement break trust.
+170,8,multi_select,exercise,166,Clear writing uses?,Jargon|Long chains|Plain words|One idea,2|3,,,Easy lines get read.
+171,8,true_false,preview,172,Readers need to know the next step.,,true,,,"True. Without one, many simply leave."
+172,8,multiple_choice,main,,Which is a call to action?,Our story|Book now|Quality matters,1,,,"""Book now"" tells the next step. ""Our story"" and ""quality matters"" don't ask for action."
+173,8,select_blank,exercise,172,"""Order now"" is a call to ___.",buy|mind|action,2,,,"""Call to action"" is the phrase. Nobody says call to buy or call to mind here."
+174,8,multiple_choice,exercise,172,Main calls to action per page?,One|Five|Several,0,,,One main step avoids hesitation. Five or several compete with each other.
+175,8,multiple_choice,exercise,172,Most specific call to action?,Click here|Free quote|Submit,1,,,"""Free quote"" says what happens. ""Click here"" and ""Submit"" don't."
+176,8,multi_select,exercise,172,A call to action should be?,Short|Specific|Vague|Hidden,0|1,,,A call to action should tell people what they will get.
+177,8,true_false,preview,178,Social proof means people follow others.,,true,,,True. A testimonial is a customer's own words.
+178,8,multiple_choice,main,,What is social proof?,Seller's claims|Lower prices|Following others,2,,,"We follow others, as a story shows. A seller's claims or lower prices aren't others' choices."
+179,8,select_blank,exercise,178,A customer's own quote is a ___.,testimonial|slogan|persona,0,,,It is their experience in their words.
+180,8,multiple_choice,exercise,178,Which is social proof?,"""We're great""|""500 joined""|""Trust us""",1,,,"""500 joined"" shows others' choices. ""We're great"" and ""Trust us"" are your claims."
+181,8,multiple_choice,exercise,178,What makes a story work?,Invented hero|Long history|Real results,2,,,Real results persuade. An invented hero misleads; a long history can bore.
+182,8,multiple_choice,exercise,178,Before using a testimonial?,Ask permission|Rewrite it|Invent names,0,,,Ask permission first. Never rewrite it or invent names.
+183,8,multi_select,exercise,178,Honest proof includes?,Invented quotes|Real reviews|True numbers|Paid fakes,1|2,,,Fake proof misleads and can be illegal.
+184,8,select_blank,exercise,178,A story often starts with a ___.,discount|problem|sale,1,,,The problem makes readers care.
+185,9,true_false,preview,186,A SMART goal is specific and time-bound.,,true,,,"True. It is also measurable, achievable and relevant."
+186,9,multiple_choice,main,,Which is SMART?,More sales|Be best|20 June sales,2,,,"""20 June sales"" has number and date. ""More sales"" and ""be best"" have neither."
+187,9,select_blank,exercise,186,The T in SMART means time-___.,bound|flexible|limitless,0,,,A deadline says when to check.
+188,9,multiple_choice,exercise,186,"In a SMART goal, M means?",Motivating|Measurable|Memorable,1,,,Measurable: you can count it. Motivating or memorable aren't the SMART letter.
+189,9,multiple_choice,exercise,186,"""More sales someday"" isn't SMART. Missing?",A slogan|A logo|A deadline,2,,,It lacks a deadline. A slogan or a logo doesn't make goals checkable.
+190,9,match_pairs,exercise,186,Match letter and meaning.,S↔Specific|M↔Measurable|A↔Achievable,,,,"Each SMART goal is clear, countable and possible."
+191,9,multi_select,exercise,186,Which fit a SMART goal?,No owner|A number|A date|Vague wishes,1|2,,,Numbers and dates make progress visible.
+192,9,true_false,preview,193,A marketing channel is a route to people.,,true,,,True. Focus means choosing few and doing them well.
+193,9,multiple_choice,main,,What is a marketing channel?,Audience route|Sales target|Price group,0,,,A route to an audience. A sales target is a goal; a price group sorts costs.
+194,9,select_blank,exercise,193,Email and search are marketing ___.,budgets|channels|slogans,1,,,Each is a route to people.
+195,9,multiple_choice,exercise,193,How do you pick a channel?,Follow hype|Follow rivals|Follow buyers,2,,,"Follow your buyers. If you follow hype or follow rivals, you may miss them."
+196,9,multiple_choice,exercise,193,Why focus on a few channels?,Limited time|Legal limits|Platform rules,0,,,Time is limited. Legal limits or platform rules rarely restrict channel numbers.
+197,9,multi_select,exercise,193,Which can be a marketing channel?,Search engines|Your payroll|Your lease|Local events,3|0,,,Both are routes to people.
+198,9,select_blank,exercise,193,Test one new channel at a ___.,price|time|cost,1,,,You can then see what it did.
+199,9,true_false,preview,200,A content calendar sets what to publish when.,,true,,,True. A marketing budget sets money and time.
+200,9,multiple_choice,main,,What is a content calendar?,Budget sheet|Contact list|Publishing schedule,2,,,"What to publish, when. A budget sheet tracks money; a contact list holds people."
+201,9,select_blank,exercise,200,Money and time set aside: your marketing ___.,budget|forecast|profit,0,,,It limits and guides what you do.
+202,9,multiple_choice,exercise,200,What should a budget count?,"Money only|Money, hours|Posts only",1,,,Count money and hours. Money only or posts only hides your time.
+203,9,multiple_choice,exercise,200,Why use a content calendar?,Instant sales|Free adverts|Steady publishing,2,,,It keeps publishing steady. It gives no instant sales or free adverts.
+204,9,multi_select,exercise,200,Calendar entries need?,Date|Topic|Profit margin|Follower count,0|1,,,Who reads it must know what and when.
+205,9,select_blank,exercise,200,A content calendar beats a ___ burst.,sudden|yearly|paid,0,,,A content calendar turns bursts into regular work that builds familiarity.
+206,9,true_false,preview,207,"A plan joins message, goals and channels.",,true,,,True. Each part supports the others.
+207,9,multiple_choice,main,,"Your one-sentence ""who gets what""?",Content calendar|Value proposition|Brand identity,1,,,Your value proposition. A content calendar schedules posts; brand identity covers looks.
+208,9,multiple_choice,exercise,207,"""Call today"" is a?",Testimonial|Benefit|Next step,2,,,It names the next step. A testimonial quotes a customer; a benefit states a gain.
+209,9,multiple_choice,exercise,207,Which goal can be checked?,50 signups|Grow awareness|Improve reach,0,,,"""50 signups"" can be counted. ""Grow awareness"" and ""improve reach"" give no number."
+210,9,match_pairs,exercise,207,Match the term.,Positioning↔Place in minds|Brand voice↔Sound of writing|SMART goal↔Checkable target,,,,A plan uses all three.
+211,9,match_pairs,exercise,207,Match each term to its meaning.,Reputation↔What others say|Brand recognition↔Knowing on sight|Value-based pricing↔Priced by worth,,,,"Review: Reputation, Brand recognition, Value-based pricing and their meanings."
+212,9,match_pairs,exercise,207,Pair each word with its sense.,Upselling↔Suggest bigger version|Call to action↔Next step|Social proof↔Following others,,,,"Review: Upselling, Call to action, Social proof and their meanings."
+213,10,true_false,preview,214,A home page should show what you do.,,true,,,True. Mobile-friendly pages work well on phones.
+214,10,multiple_choice,main,,What should a home page say?,Full history|Your work|Legal terms,1,,,Show your work first. Full history and legal terms can sit elsewhere.
+215,10,multiple_choice,exercise,214,What does mobile-friendly mean?,Shop sold|Print only|Phone ready,2,,,Comfortable on phones. It has nothing to do with being sold in a shop or print only.
+216,10,multiple_choice,exercise,214,Which helps a home page?,Clear action|Full history|Legal terms,0,,,A clear action guides visitors. Full history and legal terms can sit elsewhere.
+217,10,multiple_choice,exercise,214,Best mobile-friendly test?,Desktop only|Use phones|Ask designer,1,,,Use phones yourself. Desktop only misses problems; ask a designer later if needed.
+218,10,multi_select,exercise,214,A home page should show?,Profit margins|Internal notes|Your products|Contact details,2|3,,,Visitors need to understand and reach you.
+219,10,select_blank,exercise,214,"On phones, buttons should be easy to ___.",miss|miniaturize|tap,2,,,Small targets frustrate people.
+220,10,true_false,preview,221,A landing page has one goal.,,true,,,"True. For example, booking a visit."
+221,10,multiple_choice,main,,What is a landing page?,One-goal page|Home page|Contact list,0,,,A single goal per page. A home page does many jobs; a contact list isn't a page.
+222,10,select_blank,exercise,221,A landing page has a single ___.,menu|goal|sidebar,1,,,Every part supports that one action.
+223,10,multiple_choice,exercise,221,Good goal for a landing page?,Read everything|Follow everywhere|Book lessons,2,,,"""Book lessons"" is one action. ""Read everything"" and ""follow everywhere"" aren't."
+224,10,multiple_choice,exercise,221,What should a landing page remove?,Distracting links|The price|The button,0,,,Distracting links. Keep the price visible and the button to act.
+225,10,multi_select,exercise,221,A landing page needs?,One action|Many goals|Long history|Clear headline,3|0,,,Focus helps the visitor act.
+226,10,select_blank,exercise,221,An advert should match its landing ___.,audience|page|budget,1,,,The ad should match the page. Audience and budget are campaign settings.
+227,10,true_false,preview,228,A conversion is the action you want.,,true,,,True. Conversion rate is the share of visitors who do it.
+228,10,multiple_choice,main,,What is a conversion?,Currency exchange|Page redesign|Desired action,2,,,A desired action. Currency exchange and page redesign are unrelated meanings.
+229,10,select_blank,exercise,228,5 buyers from 100 visitors: ___.,5%|50%|95%,0,,,Conversion rate is converters divided by visitors.
+230,10,multiple_choice,exercise,228,2 bookings from 50 visitors?,2%|4%|25%,1,,,2 divided by 50 is 0.04.
+231,10,multiple_choice,exercise,228,Which can be a conversion?,Ad view|Post published|Newsletter signup,2,,,A newsletter signup is wanted action. An ad view or a post published isn't visitor action.
+232,10,select_blank,exercise,228,Conversion rate is converters divided by ___.,visitors|customers|adverts,0,,,It shows the share who act.
+233,10,multi_select,exercise,228,Which may raise conversion rate?,Faster page|Longer form|Hidden price|Clearer button,3|0,,,Less effort and doubt help people act.
+234,11,true_false,preview,235,Crawling is how search engines discover pages.,,true,,,True. Indexing is how they store them.
+235,11,multiple_choice,main,,What does crawling do?,Writes pages|Discovers pages|Sells adverts,1,,,It discovers pages. It doesn't write pages or sell adverts.
+236,11,select_blank,exercise,235,Storing a page for results is ___.,anchoring|bundling|indexing,2,,,Only stored pages can appear.
+237,11,order,exercise,235,"Order search steps, first to last.",Crawling|Indexing|Showing results,,,,"Find, store, then display."
+238,11,select_blank,exercise,235,A tool that finds pages: search ___.,engine|advert|ranking,0,,,It helps people find information.
+239,11,select_blank,exercise,235,Unindexed pages will ___ in search.,rank lower|not appear|cost extra,1,,,They are not in the stored set.
+240,11,select_blank,exercise,235,Links help crawling software ___ pages.,hide|rewrite|discover,2,,,The program follows links to new pages.
+241,11,multi_select,exercise,235,Which help crawling?,Public access|Blocking crawlers|Password walls|Internal links,3|0,,,Crawlers need to reach it.
+242,11,true_false,preview,243,Some search listings are not paid for.,,true,,,True. They appear because they seem useful.
+243,11,multiple_choice,main,,What does SEO improve?,Free visibility|Paid placements|Email delivery,0,,,Free visibility in organic results. Paid placements are adverts; email delivery is separate.
+244,11,select_blank,exercise,243,Unpaid listings are ___ results.,paid|organic|local,1,,,Nobody pays for that placement.
+245,11,multiple_choice,exercise,243,The S and O in SEO?,Search outreach|Sales optimization|Search optimization,2,,,Search optimization. Search outreach and sales optimization are different work.
+246,11,multiple_choice,exercise,243,How fast does SEO work?,Takes months|Always instantly|One day,0,,,"Usually months. Results aren't always instantly there, nor done in one day."
+247,11,multi_select,exercise,243,Good SEO work includes?,Copied articles|Useful pages|Clear titles|Hidden text,1|2,,,Tricks can get a site demoted.
+248,11,select_blank,exercise,243,You cannot pay to rank in ___ results.,paid|organic|promoted,1,,,Paid placements are labelled separately.
+249,11,true_false,preview,250,A keyword is what people type.,,true,,,True. Search intent is what they want to do.
+250,11,multiple_choice,main,,What is a keyword?,Ad headline|Page address|Searched words,2,,,Words searchers type. An ad headline or page address is what you write.
+251,11,select_blank,exercise,250,What the searcher wants is search ___.,intent|engine|rank,0,,,Match the page to that goal.
+252,11,multiple_choice,exercise,250,"""Buy running shoes"" intent?",Learn history|Purchase|Compare shops,1,,,They want to buy. To learn history or compare shops comes before that.
+253,11,multiple_choice,exercise,250,"""How to tie laces"" intent?",Purchase|Compare prices|Learn,2,,,They want to learn. Purchase and compare prices are buying intents.
+254,11,multi_select,exercise,250,Where to find keyword ideas?,Random words|Rival's code|Customer questions|Search suggestions,2|3,,,Real questions show real wording.
+255,11,select_blank,exercise,250,Use a keyword in natural ___.,sentences|repeated strings|tiny footers,0,,,Stuffing words makes pages worse.
+256,12,true_false,preview,257,"E-E-A-T covers experience, expertise, authority and trust.",,true,,,True. Helpful content shows them.
+257,12,multiple_choice,main,,What does the E-E-A-T idea cover?,Ad spend|Trustworthiness|Page design,1,,,Trust sits at its centre. Ad spend and page design aren't part of it.
+258,12,select_blank,exercise,257,Content made for people first is ___ content.,viral|sponsored|helpful,2,,,Helpful content serves readers. Viral is about spread; sponsored is paid.
+259,12,multiple_choice,exercise,257,Which shows experience?,Work photos|Stock images|Big promises,0,,,Your own work photos. Stock images and big promises prove nothing.
+260,12,multiple_choice,exercise,257,Is E-E-A-T one ranking score?,Yes|No|Only yearly,1,,,"No. It guides quality judgement; neither ""yes"" nor ""only yearly"" scoring applies."
+261,12,multi_select,exercise,257,Helpful content is?,Reader-focused|Widely copied|Keyword-stuffed|Accurate,3|0,,,Readers judge whether it solved their question.
+262,12,select_blank,exercise,257,Name the author to show ___.,popularity|speed|expertise,2,,,Readers can see who knows the subject.
+263,12,true_false,preview,264,A title tag is the page's title.,,true,,,True. A meta description is a short summary. Search engines may write their own.
+264,12,multiple_choice,main,,What is a title tag?,Search headline|Meta description|Page footer,0,,,The title tag is the page title; a meta description is a short summary search engines may rewrite.
+265,12,select_blank,exercise,264,The short summary is the meta ___.,keyword|description|title,1,,,Search may show it under the title.
+266,12,multiple_choice,exercise,264,Best title tag?,Home|Page 1|Bike repair in Leeds,2,,,"It says what and where. ""Home"" and ""Page 1"" tell searchers nothing."
+267,12,multiple_choice,exercise,264,Must search show your description?,No|Always|Only paid,0,,,"No. Search engines may write their own; it isn't always used, nor only paid."
+268,12,multi_select,exercise,264,A good title tag is?,"Unique|Descriptive|Same everywhere|Just ""Welcome""",0|1,,,Each page needs its own clear title.
+269,12,select_blank,exercise,264,A clear meta description can earn more ___.,rankings|clicks|staff,1,,,A clear summary earns clicks. It doesn't add rankings or staff.
+270,12,true_false,preview,271,A backlink is a link from another site.,,true,,,True. Page speed is how fast pages load.
+271,12,select_blank,main,,A link from another website: a ___.,keyword|snippet|backlink,2,,,A backlink comes from another site; page speed is how fast pages load.
+272,12,select_blank,exercise,271,Slow pages hurt page ___.,speed|rank|length,0,,,People leave when loading drags.
+273,12,multiple_choice,exercise,271,Best kind of backlink?,Bought links|Relevant site|Random spam,1,,,A relevant site's link carries trust. Bought links and random spam risk penalties.
+274,12,multiple_choice,exercise,271,What often slows a page?,Short text|Simple layout|Huge images,2,,,Huge images. Short text and a simple layout load quickly.
+275,12,multi_select,exercise,271,Honest ways to earn a backlink?,Spam comments|Sponsor clubs|Publish guides|Buy links,1|2,,,Bought link schemes break search rules.
+276,12,select_blank,exercise,271,Compress pictures to improve page ___.,speed|relevance|ranking tag,0,,,Smaller files arrive sooner.
+277,12,true_false,preview,278,A good site serves people and search.,,true,,,True. Clear pages help both.
+278,12,multiple_choice,main,,A page with one goal?,Home page|Landing page|Contact page,1,,,A landing page. A home page or contact page serves broader needs.
+279,12,multiple_choice,exercise,278,Work for unpaid search visibility?,Paid search|Printed flyers|SEO,2,,,SEO. Paid search buys visibility; printed flyers work offline.
+280,12,multiple_choice,exercise,278,A link from another website?,Backlink|Bundle|Lead,0,,,A backlink. A bundle groups items; a lead is an interested person.
+281,12,match_pairs,exercise,278,Match the term.,Landing page↔One action|SEO↔Found in search|Backlink↔Outside link,,,,Three parts of being found and chosen.
+282,12,match_pairs,exercise,278,Match each term to its meaning.,SMART goal↔Measurable target|Marketing channel↔Route to people|Marketing budget↔Money and time,,,,"Review: SMART goal, Marketing channel, Marketing budget and their meanings."
+283,12,match_pairs,exercise,278,Pair each word with its sense.,Content calendar↔Publishing schedule|Mobile-friendly↔Works on phones|Crawling↔Discovering pages|Organic results↔Unpaid listings,,,,"Review: Content calendar, Mobile-friendly, Crawling and their meanings."
+284,13,true_false,preview,285,A Google Business Profile is free on maps.,,true,,,True. You verify it to manage your shop's details.
+285,13,multiple_choice,main,,What is Google Business Profile?,Paid website|Free listing|Ad account,1,,,A free listing shown in map results. It isn't a paid website or an ad account.
+286,13,select_blank,exercise,285,Its hours and photos show in map ___.,budgets|invoices|results,2,,,People compare businesses there.
+287,13,multiple_choice,exercise,285,How do you gain control of your profile?,Verify it|Buy followers|Print flyers,0,,,Verify it. Buy followers or print flyers and you still can't manage it.
+288,13,multiple_choice,exercise,285,What should your Google Business Profile update?,Logo history|Opening hours|Founder biography,1,,,Keep opening hours current. Logo history and founder biography matter less.
+289,13,multi_select,exercise,285,Useful profile items?,Services|Fake address|Keyword-stuffed name|Real photos,3|0,,,Google's rules require accurate details.
+290,13,select_blank,exercise,285,A Google Business Profile costs ___ to create.,monthly fees|millions|nothing,2,,,The basic listing is free.
+291,13,true_false,preview,292,Local SEO helps you show up nearby.,,true,,,"True. Google weighs relevance, distance and prominence."
+292,13,multiple_choice,main,,What is local SEO?,Nearby visibility|National advertising|Email reach,0,,,Showing up nearby. National advertising and email reach work differently.
+293,13,select_blank,exercise,292,How well you match: ___.,distance|relevance|prominence,1,,,It compares your details with the search.
+294,13,select_blank,exercise,292,How far away you are: ___.,relevance|prominence|distance,2,,,Closer places are often favoured.
+295,13,select_blank,exercise,292,How well known you are: ___.,prominence|distance|relevance,0,,,Reviews and mentions can add to it.
+296,13,multiple_choice,exercise,292,Which can you not change quickly?,Opening hours|Distance|Categories,1,,,Distance: your location is fixed. You can edit opening hours and categories.
+297,13,multiple_choice,exercise,292,Which improves relevance?,Longer name|More photos only|Accurate categories,2,,,Accurate categories. A longer name or more photos only don't describe your service.
+298,13,multi_select,exercise,292,Which support prominence?,Fake reviews|Hidden text|Customer reviews|Local press,2|3,,,Real recognition counts; faking breaks rules.
+299,13,match_pairs,exercise,292,Match the factor.,Relevance↔Fits the search|Distance↔How near|Prominence↔How well known,,,,Google names these three for local ranking.
+300,13,multiple_choice,exercise,292,What is local SEO for?,Nearby customers|Worldwide shipping|Email delivery,0,,,Finding nearby customers. It isn't about worldwide shipping or email delivery.
+301,13,true_false,preview,302,NAP details should be identical everywhere.,,true,,,True. A business citation is a mention of them.
+302,13,multiple_choice,main,,What kind of details is NAP?,Ad results|Contact basics|Sales figures,1,,,"Name, address, phone, such as Ana's Bikes, 4 Elm Street. Not ad results or sales figures."
+303,13,select_blank,exercise,302,Your details listed elsewhere: a business ___.,conversion|snippet|citation,2,,,Directories commonly list them.
+304,13,multiple_choice,exercise,302,Which keeps NAP consistent?,Same spelling|Varied spelling|Old address,0,,,Same spelling everywhere. Varied spelling or an old address confuses.
+305,13,multiple_choice,exercise,302,Where does a business citation appear?,Private messages|Online directories|Your invoices,1,,,In online directories. Private messages and your invoices aren't public mentions.
+306,13,multi_select,exercise,302,What belongs in NAP?,Profit margin|Logo file|Phone number|Street address,2|3,,,It is contact identity.
+307,13,select_blank,exercise,302,"After moving, fix NAP in every ___.",advert|invoice|listing,2,,,"Keep your NAP current, or old addresses send people astray."
+308,14,true_false,preview,309,An AI Overview summarizes search results.,,true,,,True. An answer engine replies instead of listing links.
+309,14,multiple_choice,main,,What is an AI Overview?,Result summary|Paid ranking|Site map,0,,,A summary of results. It isn't a paid ranking or a site map.
+310,14,select_blank,exercise,309,A tool replying directly is an ___ engine.,ad|answer|email,1,,,"You get a response, not just links."
+311,14,multiple_choice,exercise,309,Where does an AI Overview appear?,Inside emails|On receipts|Above results,2,,,"Near the top, above results. Not inside emails or on receipts."
+312,14,multiple_choice,exercise,309,Google's chat-style AI search is called?,Image search|AI Mode|Incognito mode,1,,,AI Mode gives an AI answer with links and takes follow-ups. It can be wrong. Image search finds pictures; Incognito mode is private browsing.
+313,14,multi_select,exercise,309,An answer engine usually?,Cites sources|Never errs|Needs nothing|Writes replies,3|0,,,It summarizes material it found.
+314,14,select_blank,exercise,309,An AI Overview draws on web ___.,ads|pages|passwords,1,,,Your page may be one of the sources.
+315,14,true_false,preview,316,Some searches end without a website visit.,,true,,,True. The answer is already on screen.
+316,14,multiple_choice,main,,What is a zero-click search?,No sale|No ranking|No visit,2,,,No website visit. It differs from no sale or no ranking.
+317,14,select_blank,exercise,316,No website visit: a zero-click ___.,search|sale|lead,0,,,Zero-click search means no visit. A sale or lead is a different result.
+318,14,multiple_choice,exercise,316,Which is often zero-click?,Sofa purchase|Opening hours|Course booking,1,,,Opening hours are quickly answered. A sofa purchase or course booking needs a visit.
+319,14,multiple_choice,exercise,316,What helps a zero-click search?,Deleted profile|Hidden hours|Accurate details,2,,,Accurate details help. A deleted profile or hidden hours lose you.
+320,14,multi_select,exercise,316,Zero-click search: what still helps?,Being mentioned|Accurate listings|Wrong hours|Blank profiles,0|1,,,Even a zero-click search can leave people aware of you.
+321,14,true_false,preview,322,GEO needs no special files for Google.,,true,,,True. GEO aims for AI citations; normal SEO still applies.
+322,14,multiple_choice,main,,What does GEO aim for?,AI citations|Map printing|Email signups,0,,,"AI citations, through direct answers and structured data. Not map printing or email signups."
+323,14,select_blank,exercise,322,Code labels describing content: structured ___.,prices|data|staff,1,,,"Structured data tells software what things are, such as opening hours."
+324,14,select_blank,exercise,322,Answer the question first: a ___ answer.,delayed|vague|direct,2,,,Readers and tools find it fast.
+325,14,multiple_choice,exercise,322,Does GEO need special files for Google?,No|Yes|Only paid,0,,,"No. Normal SEO and structured data rules apply; ""yes"" and ""only paid"" are wrong."
+326,14,multiple_choice,exercise,322,Which page opening is best?,Long preamble|Direct answer|Company history,1,,,A direct answer serves readers. A long preamble or company history delays it.
+327,14,multiple_choice,exercise,322,What is structured data?,Secret plans|Customer passwords|Content labels,2,,,"Code labels for content, such as opening hours. Never secret plans or customer passwords."
+328,14,multi_select,exercise,322,Sensible GEO habits?,Clear facts|Original experience|Hidden instructions|Invented quotes,0|1,,,Tricks and inventions damage trust.
+329,14,select_blank,exercise,322,GEO builds on ordinary ___.,SEO|paid ads|email lists,0,,,"Useful, accessible pages still matter most."
+330,14,true_false,preview,331,Being found takes a site and listings.,,true,,,True. Each covers different searches.
+331,14,multiple_choice,main,,Page built for one action?,Home page|Landing page|Blog archive,1,,,A landing page. A home page or blog archive has many paths.
+332,14,multiple_choice,exercise,331,Share of visitors who act?,Click price|Page speed|Conversion rate,2,,,Conversion rate. Click price is cost; page speed is loading time.
+333,14,multiple_choice,exercise,331,What does a searcher want to do?,Search intent|Page speed|Brand voice,0,,,Their search intent. Page speed and brand voice describe your site.
+334,14,match_pairs,exercise,331,Match the term.,Google Business Profile↔Free local listing|AI Overview↔Summary above links|Conversion rate↔Share who act,,,,Each affects how customers find you.
+335,14,match_pairs,exercise,331,Match each term to its meaning.,E-E-A-T↔Quality guide|Title tag↔Page title|Meta description↔Short summary,,,,"Review: E-E-A-T, Title tag, Meta description and their meanings."
+336,14,match_pairs,exercise,331,Pair each word with its sense.,Backlink↔Outside site link|Local SEO↔Nearby visibility|Prominence↔How well-known,,,,"Review: Backlink, Local SEO, Prominence and their meanings."
+337,14,match_pairs,exercise,331,Connect every idea to its description.,NAP↔Contact basics|Business citation↔Listed mention,,,,"Review: NAP, Business citation and their meanings."
+338,15,true_false,preview,339,Useful material can attract future buyers.,,true,,,True. It helps before asking for money.
+339,15,multiple_choice,main,,What is content marketing?,Paid adverts|Useful material|Price lists,1,,,"Useful first, selling second. Paid adverts and price lists mainly sell."
+340,15,select_blank,exercise,339,"Helpful first, selling ___.",never|loudest|second,2,,,Useful first: content marketing earns trust before pitching.
+341,15,multiple_choice,exercise,339,Which is content marketing?,Storage guide|Price rise|New chairs,0,,,A storage guide helps. A price rise notice or new chairs promote only you.
+342,15,multiple_choice,exercise,339,Where find content topics?,Rival's copy|Customer questions|Random trends,1,,,Customer questions. A rival's copy or random trends miss your buyers.
+343,15,multi_select,exercise,339,Useful-first content is?,Copied text|Practical|Honest|Pure sales pitch,1|2,,,It should help even non-buyers.
+344,15,select_blank,exercise,339,Content marketing earns attention by being ___.,loud|secret|useful,2,,,People return to what helps them.
+345,15,true_false,preview,346,A lead magnet is a free exchange.,,true,,,"True. Guides, a comparison or case study suits different stages."
+346,15,multiple_choice,main,,What is a lead magnet?,Free exchange|Paid course|Discount code,0,,,"A free exchange, such as a how-to guide. It isn't a paid course or discount code."
+347,15,select_blank,exercise,346,A solved customer problem: a case ___.,file|study|list,1,,,A case study tells the story. A case file or case list isn't that.
+348,15,multiple_choice,exercise,346,Best for someone comparing options?,Company history|Welcome note|Comparison page,2,,,A comparison page. Company history and a welcome note don't compare.
+349,15,multiple_choice,exercise,346,Best for a new problem-learner?,How-to guide|Price list|Checkout page,0,,,A how-to guide teaches. A price list or checkout page assumes readiness.
+350,15,multiple_choice,exercise,346,Which is a lead magnet?,Paid repair|Free checklist|Price list,1,,,A free checklist. A paid repair is a service; a price list trades nothing.
+351,15,match_pairs,exercise,346,Match content to use.,How-to guide↔Teach a task|Comparison↔Weigh options|Case study↔Show results,,,,Each answers a different question.
+352,15,multi_select,exercise,346,A case study should include?,The problem|The result|Invented numbers|Private secrets,0|1,,,Keep it true and permitted.
+353,15,select_blank,exercise,346,Share a case study only with ___.,a guess|a discount|permission,2,,,The customer's story is theirs.
+354,15,multiple_choice,exercise,346,What does a lead magnet collect?,Contact details|Card numbers|Passwords,0,,,Contact details. It never needs card numbers or passwords.
+355,15,true_false,preview,356,Repurposing turns one piece into several.,,true,,,True. Evergreen content stays useful for long.
+356,15,multiple_choice,main,,What is repurposing?,Deleting posts|Reusing content|Buying content,1,,,Reusing content in new forms. Deleting posts or buying content isn't that.
+357,15,select_blank,exercise,356,Content useful for years is ___.,seasonal|expired|evergreen,2,,,It keeps answering the same question.
+358,15,multiple_choice,exercise,356,Which is evergreen?,Boot care|Flash sale|Weather report,0,,,Boot care stays useful. A flash sale or weather report expires fast.
+359,15,multiple_choice,exercise,356,Which is repurposing?,Guide deleted|Guide-to-video|Guide unchanged,1,,,Guide-to-video reuses it. A guide deleted or left unchanged gains no form.
+360,15,multi_select,exercise,356,Good for repurposing?,Popular answers|Strong guides|Wrong facts|Expired deals,0|1,,,Reuse what still helps.
+361,15,select_blank,exercise,356,Review evergreen content to keep it ___.,hidden|long|accurate,2,,,Details change over time.
+362,16,true_false,preview,363,Short-form video is brief.,,true,,,True. Vertical video fills an upright phone screen.
+363,16,multiple_choice,main,,What is short-form video?,Scrolling clip|Long film|Printed leaflet,0,,,A quick clip for scrolling. A long film or printed leaflet isn't short-form.
+364,16,select_blank,exercise,363,Phone-shaped video is ___ video.,square|vertical|horizontal,1,,,Vertical fills an upright screen; square and horizontal don't.
+365,16,multiple_choice,exercise,363,Best phone video shape?,Wide|Square|Tall,2,,,Tall fills the screen. Wide and square leave space unused.
+366,16,multiple_choice,exercise,363,Good short video topic?,Quick tip|Company history|Annual accounts,0,,,A quick tip fits. Company history and annual accounts need length.
+367,16,multi_select,exercise,363,Small businesses can film?,Private files|Quick demos|Common questions|Secret processes,1|2,,,Film only what you have permission to show.
+368,16,select_blank,exercise,363,Short-form video suits one idea per ___.,month|clip|campaign,1,,,One idea per clip keeps it clear. A month or campaign holds many ideas.
+369,16,true_false,preview,370,A hook is a video's attention-grabbing opening.,,true,,,True. Watch time is how long people stay.
+370,16,multiple_choice,main,,What is a hook?,Closing request|Video length|Attention-grabbing opening,2,,,An opening that grabs attention. A closing request and video length are different.
+371,16,select_blank,exercise,370,How long people watch: watch ___.,time|rate|count,0,,,It shows whether the video held them.
+372,16,multiple_choice,exercise,370,Which is the better hook?,"""Welcome back""|""Knives ruined?""|""Um, anyway""",1,,,"""Knives ruined?"" raises concern. ""Welcome back"" and ""Um, anyway"" raise none."
+373,16,multiple_choice,exercise,370,Where should the hook go?,The end|The middle|The start,2,,,"At the start. By the middle or end, many viewers have gone."
+374,16,multi_select,exercise,370,A fair hook is?,Misleading|Unrelated|Honest|Specific,2|3,,,The video must deliver what it promises.
+375,16,select_blank,exercise,370,Cut slow parts to improve watch ___.,time|rate|count,0,,,Tighter videos hold attention.
+376,16,true_false,preview,377,Many people watch with sound off.,,true,,,True. Text on screen keeps them informed.
+377,16,multiple_choice,main,,What are captions?,Background music|On-screen spoken words|Video titles,1,,,"Spoken words on screen, as in behind the scenes clips. Not background music or video titles."
+378,16,select_blank,exercise,377,Showing your work process: behind the ___.,counter|camera|scenes,2,,,A behind-the-scenes video feels real and is easy to film.
+379,16,multiple_choice,exercise,377,Why add captions?,Silent viewing|Longer videos|Better lighting,0,,,For silent viewing. They don't require longer videos or better lighting.
+380,16,multiple_choice,exercise,377,Which improves sound?,Busy street|Quiet room|Echoing hall,1,,,A quiet room. A busy street or echoing hall muddies sound.
+381,16,multi_select,exercise,377,Easy behind-the-scenes ideas?,Tool sharpening|Card details|Customer files|Morning setup,3|0,,,Never show private details.
+382,16,select_blank,exercise,377,Check that automatic captions are ___.,hidden|lengthy|correct,2,,,Software often mishears names.
+383,17,true_false,preview,384,An algorithm picks the posts you see.,,true,,,True. Organic reach is viewers gained without payment.
+384,17,multiple_choice,main,,What does an algorithm do here?,Picks posts|Prints adverts|Pays creators,0,,,It orders each feed. It doesn't print adverts or pay creators.
+385,17,select_blank,exercise,384,Unpaid viewers of a post: organic ___.,traffic|reach|spend,1,,,No promotion bought those views.
+386,17,multiple_choice,exercise,384,The scrolling list of posts?,Funnel|Folder|Feed,2,,,The feed. A funnel shows buying steps; a folder stores files.
+387,17,multiple_choice,exercise,384,Do all followers see each post?,Usually not|Always|Only friends,0,,,"Usually not; platforms choose. It isn't always, nor limited to only friends."
+388,17,multiple_choice,exercise,384,Which often helps organic reach?,Frequent reposts|Enjoyable posts|Longer captions,1,,,Enjoyable posts. Frequent reposts and longer captions don't make people care.
+389,17,multi_select,exercise,384,Algorithm signals can include?,Sharing|Office address|Profit margin|Watch length,3|0,,,They reflect interest in the post.
+390,17,select_blank,exercise,384,An algorithm can change; don't rely on one ___.,post|topic|platform,2,,,Owned channels protect you.
+391,17,true_false,preview,392,"Engagement means comments, shares and clicks.",,true,,,True. A vanity metric looks good but guides nothing.
+392,17,multiple_choice,main,,What is engagement?,Post actions|Page followers|Posting schedule,0,,,Actions on posts. Page followers is a count; a posting schedule is timing.
+393,17,select_blank,exercise,392,A flattering but useless number: ___ metric.,target|vanity|local,1,,,It does not help you decide.
+394,17,multiple_choice,exercise,392,Which is engagement?,A view|A page load|A comment,2,,,A comment is an action. A view is passive and a page load is automatic.
+395,17,multiple_choice,exercise,392,More useful than follower count?,Resulting bookings|Total likes|Page age,0,,,Resulting bookings. Total likes and page age don't show results.
+396,17,multi_select,exercise,392,Signs of engagement?,Shares|Saved posts|Ignored posts|Bought followers,0|1,,,Real people choosing to act.
+397,17,select_blank,exercise,392,Bought followers inflate ___ numbers.,profit|vanity|honest,1,,,The number rises without real interest.
+398,17,true_false,preview,399,A community is people who interact.,,true,,,True. Replying shows someone is listening.
+399,17,multiple_choice,main,,What is a community?,Email list|One-way advert|Interacting people,2,,,People interacting. An email list or one-way advert isn't conversation.
+400,17,select_blank,exercise,399,Answering comments is ___.,replying|advertising|targeting,0,,,It turns posting into conversation.
+401,17,multiple_choice,exercise,399,Best community reply?,Silence|Quick help|Sales pitch,1,,,Quick help. Silence ignores them; a sales pitch annoys.
+402,17,multiple_choice,exercise,399,What helps a community grow?,Deleting questions|Only selling|Inviting replies,2,,,Inviting replies. Deleting questions or only selling drives people away.
+403,17,multi_select,exercise,399,Community ideas?,Spam links|Request tips|Feature members|Mock newcomers,1|2,,,Respect keeps people around.
+404,17,select_blank,exercise,399,Replying in public also helps silent ___.,readers|rivals|bots,0,,,Others learn from the answer.
+405,17,true_false,preview,406,Video and posts both serve content.,,true,,,True. Each is a way to be useful.
+406,17,multiple_choice,main,,Sharing useful material to attract buyers?,Cold calling|Content marketing|Price anchoring,1,,,Content marketing. Cold calling interrupts; price anchoring shapes price judgement.
+407,17,multiple_choice,exercise,406,Brief clip for scrolling?,Long webinar|Printed guide|Short-form video,2,,,Short-form video. A long webinar or printed guide isn't for scrolling.
+408,17,multiple_choice,exercise,406,What are comments and shares called?,Engagement|Indexing|Targeting,0,,,Engagement. Indexing stores pages; targeting picks audiences.
+409,17,match_pairs,exercise,406,Match the term.,Content marketing↔Useful material|Engagement↔Actions on posts|Short-form video↔Brief clips,,,,Core ideas of being visible.
+410,17,match_pairs,exercise,406,Match each term to its meaning.,AI Overview↔Result summary|Answer engine↔Replies directly|Zero-click search↔No visit,,,,"Review: AI Overview, Answer engine, Zero-click search and their meanings."
+411,17,match_pairs,exercise,406,Pair each word with its sense.,GEO↔Earning AI citations|Case study↔Customer story|Lead magnet↔Free exchange,,,,"Review: GEO, Case study, Lead magnet and their meanings."
+412,17,match_pairs,exercise,406,Connect every idea to its description.,Repurposing↔Reusing content|Evergreen content↔Stays useful|Watch time↔Viewing duration,,,,"Review: Repurposing, Evergreen content, Watch time and their meanings."
+413,18,true_false,preview,414,Influencer marketing means working with creators.,,true,,,"True. A micro-influencer has a small, close audience."
+414,18,multiple_choice,main,,What is influencer marketing?,Paid search|Creator partnerships|Poster printing,1,,,Partnering with trusted creators. Paid search and poster printing use none.
+415,18,select_blank,exercise,414,Small but engaged audience: ___-influencer.,mega|macro|micro,2,,,Their followers often listen closely.
+416,18,multiple_choice,exercise,414,Best creator to choose?,Matching audience|Biggest number|Lowest fee,0,,,A matching audience. The biggest number or lowest fee may miss buyers.
+417,18,multiple_choice,exercise,414,What to check in a creator first?,Follower total|Real engagement|Logo style,1,,,Real engagement. Follower total can mislead; logo style hardly matters.
+418,18,multi_select,exercise,414,A creator deal should state?,Hidden sponsorship|Secret praise|Deliverables|Payment,2|3,,,Clear terms protect both sides.
+419,18,select_blank,exercise,414,A creator's main asset is audience ___.,reach|following|trust,2,,,Trust makes recommendations work. Reach and following only count people.
+420,18,true_false,preview,421,Customers make user-generated content.,,true,,,"True. It includes their posts, photos and videos."
+421,18,multiple_choice,main,,What is user-generated content?,Customer posts|Brand adverts|Staff posts,0,,,Content customers make. Brand adverts and staff posts come from you.
+422,18,select_blank,exercise,421,Customer photos are user-___ content.,paid|generated|staff,1,,,Customers created them.
+423,18,multiple_choice,exercise,421,Before reposting customer content?,Remove credit|Just repost|Ask permission,2,,,Ask permission. Never remove credit or just repost.
+424,18,multiple_choice,exercise,421,How encourage customer photos?,Invite them|Invent accounts|Copy strangers,0,,,Invite them. Don't invent accounts or copy strangers.
+425,18,multi_select,exercise,421,Why is customer content useful?,Believable|No permission|Always positive|Real use,3|0,,,Real customers show real experience.
+426,18,true_false,preview,427,A disclosure admits payment or gifts.,,true,,,True. Co-marketing is two businesses promoting together.
+427,18,multiple_choice,main,,What is disclosure?,Hiding payment|Admitting sponsorship|Claiming independence,1,,,Admitting sponsorship. Hiding payment or claiming independence misleads.
+428,18,select_blank,exercise,427,Two businesses promoting together: ___-marketing.,anti|self|co,2,,,Both share audiences and effort.
+429,18,multiple_choice,exercise,427,Photographer's co-marketing partner?,Wedding florist|Rival photographer|Tyre shop,0,,,A wedding florist shares customers. A rival photographer competes; a tyre shop doesn't fit.
+430,18,multiple_choice,exercise,427,"For disclosure, a gifted product is?",Kept private|Disclosed|Denied,1,,,"Disclosed, as gifts influence. It must not be kept private or denied."
+431,18,multi_select,exercise,427,A clear disclosure is?,Tiny|Easily seen|Plainly worded|Buried,1|2,,,People should not have to hunt.
+432,18,select_blank,exercise,427,Co-marketing shares costs and ___.,profits|customers only|audiences,2,,,Partners share costs and audiences. Profits and customers only aren't the usual phrase.
+433,18,true_false,preview,434,Offline marketing happens in the physical world.,,true,,,True. Printed signs and local events count.
+434,18,multiple_choice,main,,What is offline marketing?,"Flyers, events|Online adverts|Email filtering",0,,,"Signs, flyers and events in the physical world. Online adverts and email filtering happen on screens."
+435,18,select_blank,exercise,434,A market stall is a local ___.,advert|event|search,1,,,You meet buyers face to face.
+436,18,multiple_choice,exercise,434,Good printed signs are?,Very wordy|Very faint|Instantly readable,2,,,Instantly readable: people pass quickly. Very wordy or very faint signs fail.
+437,18,multiple_choice,exercise,434,How to track printed signs?,Unique code|Guess mood|Count passers,0,,,A unique code on signs shows results. To guess mood or count passers proves little.
+438,18,multi_select,exercise,434,Offline marketing includes?,Search ranking|Email automation|Flyers|Fair sponsorship,2|3,,,These happen in the physical world.
+439,18,select_blank,exercise,434,"At a local event, start a friendly ___.",argument|conversation|pitch,1,,,Meeting people builds trust.
+440,18,true_false,preview,441,"Trust grows through honest, useful posting.",,true,,,True. People return to what helps.
+441,18,multiple_choice,main,,Opening that stops the scroll?,Caption|Footer|Hook,2,,,A hook. A caption adds text; a footer sits at the end.
+442,18,multiple_choice,exercise,441,Rules choosing what appears?,Algorithm|Guarantee|Content calendar,0,,,An algorithm. A guarantee lowers risk; a content calendar is your plan.
+443,18,multiple_choice,exercise,441,Saying a post is paid?,Endorsement|Disclosure|Sponsorship,1,,,Disclosure is saying it. Endorsement and sponsorship describe the deal itself.
+444,18,match_pairs,exercise,441,Match the term.,Content marketing↔Helping to attract|Engagement↔Actions on posts|Disclosure↔Stating sponsorship,,,,Ideas behind trusted posting.
+445,18,match_pairs,exercise,441,Match each term to its meaning.,Organic reach↔Unpaid viewers|Vanity metric↔Looks impressive only|Community↔People interacting,,,,"Review: Organic reach, Vanity metric, Community and their meanings."
+446,18,match_pairs,exercise,441,Pair each word with its sense.,Influencer marketing↔Creator partnership|Micro-influencer↔Small creator,,,,"Review: Influencer marketing, Micro-influencer and their meanings."
+447,19,true_false,preview,448,Email marketing needs an opt-in.,,true,,,True. An opt-in is permission to send.
+448,19,multiple_choice,main,,What is an opt-in?,Bought address|Silent default|Active agreement,2,,,Active agreement to join an email list. A bought address or silent default gives none.
+449,19,select_blank,exercise,448,Messaging willing subscribers: ___ marketing.,email|influencer|offline,0,,,It reaches people who asked to hear.
+450,19,multiple_choice,exercise,448,How should you build a list?,Buy addresses|Request permission|Copy websites,1,,,Request permission. Never buy addresses or copy websites.
+451,19,multiple_choice,exercise,448,Why own an email list?,Guaranteed opens|Free ads|Direct contact,2,,,You contact them directly. It brings no guaranteed opens or free ads.
+452,19,multi_select,exercise,448,Fair ways to get permission?,Unticked box|Checkout question|Pre-ticked box|Bought list,0|1,,,The person must actively agree.
+453,19,select_blank,exercise,448,An email list without permission harms ___.,trust|reach only|page speed,0,,,People mark it as spam.
+454,19,multiple_choice,exercise,448,What does opt-in require?,Silence|An active choice|Prefilled box,1,,,An active choice. Silence or a prefilled box isn't permission.
+455,19,true_false,preview,456,A signup form collects the email address.,,true,,,True. The welcome email then greets the person.
+456,19,multiple_choice,main,,What is a welcome email?,Final bill|Sales push|First greeting,2,,,The first greeting after signup. It isn't a final bill or sales push.
+457,19,select_blank,exercise,456,People enter details in a signup ___.,form|banner|sidebar,0,,,It collects permission and address.
+458,19,select_blank,exercise,456,A signup form asks ___.,every detail|essentials only|home address,1,,,Fewer fields mean more signups. Asking every detail or a home address puts people off.
+459,19,select_blank,exercise,456,Send the welcome email ___.,next year|next quarter|right away,2,,,Interest is highest just after joining.
+460,19,multi_select,exercise,456,A welcome email can?,Say thanks|Set expectations|Add fees|Hide unsubscribe,0|1,,,It sets honest expectations.
+461,19,select_blank,exercise,456,Welcome email: say how ___ you'll write.,often|rarely|secretly,0,,,Clear expectations reduce complaints.
+462,19,true_false,preview,463,Segmentation groups your subscribers.,,true,,,True. Personalization fits the message to the person.
+463,19,multiple_choice,main,,What is segmentation?,Sorting invoices|Grouping subscribers|Sending more,1,,,Grouping subscribers. It isn't sorting invoices or just sending more.
+464,19,multiple_choice,exercise,463,What is personalization?,Storing pages|Grouping prices|Fitting the message,2,,,Fitting the message to a person. It isn't storing pages or grouping prices.
+465,19,multiple_choice,exercise,463,Which segmentation group works?,Recent buyers|All subscribers|Random sample,0,,,A segment shares a trait. All subscribers or a random sample share none that matters.
+466,19,multiple_choice,exercise,463,Which is personalization?,Identical notes|Favorite size|Bulk discount,1,,,A favorite size responds to them. Identical notes and bulk discount treat all alike.
+467,19,multi_select,exercise,463,Useful segmentation data?,Private secrets|Past purchases|Stated interests|Guessed illness,1|2,,,"Use relevant, expected information."
+468,19,select_blank,exercise,463,Smaller relevant groups often ___ more.,complain|leave|click,2,,,Relevant messages earn attention.
+469,20,true_false,preview,470,A subject line shows before opening.,,true,,,True. A click-through rate then shows how many of those reached went on to click.
+470,20,multiple_choice,main,,What is a subject line?,Visible title|Email footer|Sender address,0,,,The title seen first. An email footer and sender address sit elsewhere.
+471,20,select_blank,exercise,470,"Click-through rate, 20 of 1,000 delivered: ___.",20%|2%|0.2%,1,,,"Click-through rate: 20 clicks divided by 1,000 delivered emails."
+472,20,multiple_choice,exercise,470,"Click-through rate, 30 of 600 delivered?",30%|2%|5%,2,,,Click-through rate: 30 divided by 600 is 0.05.
+473,20,multiple_choice,exercise,470,Best subject line?,Friday delivery|READ NOW!!!|Re: hello,0,,,"""Friday delivery"" is clear. ""READ NOW!!!"" shouts; ""Re: hello"" fakes a reply."
+474,20,multi_select,exercise,470,A good subject line is?,Misleading|All capitals|Honest|Short,2|3,,,Tricks cause complaints.
+475,20,select_blank,exercise,470,Email click-through rate: clicks divided by ___.,opens only|delivered emails|unfollows,1,,,"Divide clicks by emails that arrived. Dividing by opens gives a different figure, and unfollows aren't email sends."
+476,20,true_false,preview,477,Marketing automation sends triggered messages.,,true,,,True. An event starts each one.
+477,20,multiple_choice,main,,What is marketing automation?,Manual letters|Paid adverts|Triggered messages,2,,,"Messages sent on triggers, like an abandoned cart. Manual letters are hand-sent; paid adverts bought."
+478,20,multiple_choice,exercise,477,What is an abandoned cart?,Unpaid items|Broken trolley|Closed account,0,,,Items chosen but unpaid. Not a broken trolley or closed account.
+479,20,multiple_choice,exercise,477,Which triggers automation?,New month|New signup|Price change,1,,,A new signup is customer action. A new month or price change isn't.
+480,20,multiple_choice,exercise,477,Good cart reminder?,"Ten hourly|Threatening|Gentle, stoppable",2,,,An abandoned cart reminder should be gentle. Ten hourly or threatening messages drive people away.
+481,20,multi_select,exercise,477,Sensible automations?,Welcome message|Daily spam|Fake warnings|Booking reminder,3|0,,,Each should serve the customer.
+482,20,select_blank,exercise,477,Check each automation now and ___.,then|never|only once,0,,,Prices and links inside an automation go out of date.
+483,20,true_false,preview,484,Deliverability means email reaching the inbox.,,true,,,True. Easy unsubscribing and a low spam complaint rate help.
+484,20,multiple_choice,main,,What is deliverability?,Sending speed|Reaching the inbox|List size,1,,,Reaching the inbox; email authentication and unsubscribe links help. Sending speed and list size don't measure arrival.
+485,20,select_blank,exercise,484,Stopping future emails is to ___.,forward|archive|unsubscribe,2,,,It must be easy.
+486,20,select_blank,exercise,484,Reporting mail as spam: a spam ___.,complaint|filter|budget,0,,,Many complaints damage delivery.
+487,20,multiple_choice,exercise,484,Proof your mail is really yours?,Message length|Email authentication|Logo size,1,,,Email authentication records show mail is yours. Message length and logo size don't.
+488,20,multiple_choice,exercise,484,Good unsubscribe link?,"Hidden, tiny|Login required|One click",2,,,"One click. A hidden, tiny link or login required causes complaints."
+489,20,multiple_choice,exercise,484,Too many spam complaint reports cause?,Filtered mail|Faster delivery|Better ranking,0,,,Mail gets filtered. Complaints never bring faster delivery or better ranking.
+490,20,multi_select,exercise,484,What protects deliverability?,Bought lists|Hidden unsubscribe|Permission|Sender proof,2|3,,,Wanted mail from a verified sender arrives more often.
+491,20,select_blank,exercise,484,Gmail asks bulk senders for one-click ___.,purchase|unsubscribe|reply,1,,,A 2024 rule for large senders.
+492,20,true_false,preview,493,Wanted email reaches inboxes more often.,,true,,,True. Permission and relevance help.
+493,20,multiple_choice,main,,Actively agreeing to messages?,Snooze|Archive|Opt-in,2,,,Opt-in. Snooze pauses and archive stores; neither grants permission.
+494,20,multiple_choice,exercise,493,Title seen before opening?,Subject line|Headline|Meta description,0,,,The subject line. A headline tops a page; a meta description serves search.
+495,20,multiple_choice,exercise,493,Reaching the inbox is called?,Personalization|Deliverability|Segmentation,1,,,Deliverability. Personalization fits messages; segmentation groups people.
+496,20,match_pairs,exercise,493,Match the term.,Opt-in↔Active agreement|Subject line↔Inbox title|Deliverability↔Reaching the inbox,,,,Basics of email that works.
+497,20,match_pairs,exercise,493,Match each term to its meaning.,User-generated content↔Customer-made posts|Offline marketing↔Physical-world promotion|Email marketing↔Permission-based messages|Welcome email↔First greeting,,,,"Review: User-generated content, Offline marketing, Email marketing and their meanings."
+498,21,true_false,preview,499,Retention means keeping your customers.,,true,,,True. Churn is the share who stop.
+499,21,multiple_choice,main,,What is churn?,New buyers|Ad spend|Lost buyers,2,,,Lost buyers. New buyers are gains; ad spend is cost.
+500,21,select_blank,exercise,499,Keeping customers buying is ___.,retention|promotion|auction,0,,,It grows value from people you know.
+501,21,multiple_choice,exercise,499,5 of 100 stop: churn?,95%|5%|20%,1,,,5 divided by 100.
+502,21,multiple_choice,exercise,499,10 of 50 stop: churn?,10%|40%|20%,2,,,10 divided by 50 is 0.2.
+503,21,multiple_choice,exercise,499,What helps retention?,Reliable service|Surprise fees|Slow replies,0,,,Reliable service. Surprise fees and slow replies push people away.
+504,21,multi_select,exercise,499,Signs of rising churn?,Cancellations|Fewer visits|More referrals|More renewals,0|1,,,People are leaving.
+505,21,select_blank,exercise,499,Ask leaving customers ___ they left.,whether|why|when,1,,,"Ask why, to learn the cause. Whether and when don't explain it."
+506,21,true_false,preview,507,Rewards can encourage return visits.,,true,,,True. A stamp card is one example.
+507,21,multiple_choice,main,,What is a loyalty program?,Referral scheme|Bank loan|Return rewards,2,,,Rewards for returning. A referral scheme rewards recommendations; a bank loan is debt.
+508,21,select_blank,exercise,507,Tenth coffee free is a ___.,reward|penalty|fee,0,,,It thanks repeat buyers.
+509,21,multiple_choice,exercise,507,Good loyalty program rules?,Secret points|Clear terms|Shifting terms,1,,,Clear terms get used. Secret points or shifting terms confuse.
+510,21,multiple_choice,exercise,507,Which reward fits a salon?,Parking fee|Longer wait|Free add-on,2,,,A free add-on suits a salon. A parking fee or longer wait is no reward.
+511,21,multi_select,exercise,507,Check before launching a loyalty program?,Fake points|Reward cost|Easy tracking|Hidden rules,1|2,,,It must be affordable and fair.
+512,21,true_false,preview,513,Net Promoter Score asks about recommending you.,,true,,,True. It is one kind of feedback.
+513,21,multiple_choice,main,,What does Net Promoter Score ask?,Recommendation likelihood|Purchase frequency|Price satisfaction,0,,,Likelihood of recommending you. Not purchase frequency or price satisfaction.
+514,21,select_blank,exercise,513,Customer comments about service: ___.,engagement|feedback|reputation,1,,,Comments are feedback. Engagement counts actions; reputation is wider opinion.
+515,21,multiple_choice,exercise,513,Net Promoter Score uses which scale?,1-3|A-F|0-10,2,,,Net Promoter Score treats higher answers as more likely to recommend.
+516,21,multiple_choice,exercise,513,After collecting feedback?,Fix patterns|Delete it|Argue back,0,,,Fix patterns. Don't delete it or argue back.
+517,21,multi_select,exercise,513,A good feedback request is?,Timely|Very long|Slanted|Short,3|0,,,"Easy, neutral questions get answers."
+518,21,select_blank,exercise,513,Net Promoter Score measures willingness to ___.,complain|recommend|discount,1,,,It asks about telling others.
+519,22,true_false,preview,520,Asking for reviews works right after service.,,true,,,True. Good timing matters.
+520,22,multiple_choice,main,,Best timing for asking for reviews?,Years later|Before service|Right after,2,,,Right after helping. Years later is forgotten; before service there's nothing to judge.
+521,22,select_blank,exercise,520,Asking for reviews means requesting an online ___.,review|invoice|refund,0,,,An online review is read by others before they choose.
+522,22,multiple_choice,exercise,520,Asking for reviews: what breaks Google's rules?,Praise replies|Staff quotas|Link sharing,1,,,Asking for reviews is fine; setting staff a number to get isn't. Praise replies and link sharing are fine.
+523,22,multiple_choice,exercise,520,Which is bad practice?,Asking everyone|Sending links|Buying reviews,2,,,Buying reviews misleads. Asking everyone and sending links are fair.
+524,22,multi_select,exercise,520,Fair ways of asking for reviews?,Ask everyone|Easy link|Staff names|Onsite pressure,0|1,,,Google bans asking for staff names in reviews and pressuring people on your premises.
+525,22,select_blank,exercise,520,Good timing means while experience is ___.,fresh|forgotten|disputed,0,,,Details are easy to recall.
+526,22,true_false,preview,527,A review response is a public reply.,,true,,,"True. Stay calm, then fix the problem offline."
+527,22,multiple_choice,main,,What is a review response?,Private note|Public reply|Sales pitch,1,,,A public reply. A private note or sales pitch misses readers.
+528,22,select_blank,exercise,527,Stay ___ when answering criticism.,defensive|silent|calm,2,,,Readers judge your tone.
+529,22,multiple_choice,exercise,527,Where to solve personal details?,Privately|Public comments|On posters,0,,,Privately. Public comments and posters expose details.
+530,22,order,exercise,527,"Order reply steps, first to last.",Thank them|Acknowledge issue|Offer to fix,,,,"Courtesy first, then a path to solve it."
+531,22,multiple_choice,exercise,527,Which is a calm reply?,"""You're lying""|""Let's fix""|""Not us""",1,,,"""Let's fix"" helps. ""You're lying"" and ""Not us"" inflame."
+532,22,multi_select,exercise,527,A calm reply avoids?,Insults|Private data|An apology|A contact,0|1,,,A calm reply never attacks or reveals details.
+533,22,select_blank,exercise,527,"To fix offline, share a contact ___.",form|survey|method,2,,,A contact method lets them reach you. A form or survey isn't the phrase.
+534,22,true_false,preview,535,Word of mouth is people recommending you.,,true,,,True. A referral program rewards sending new customers.
+535,22,multiple_choice,main,,What is word of mouth?,People recommending|Paid sponsorship|Search advertising,0,,,People recommending you. Paid sponsorship and search advertising cost money.
+536,22,select_blank,exercise,535,Rewarding customers who send others: ___ program.,loyalty|referral|refund,1,,,It encourages recommendations.
+537,22,multiple_choice,exercise,535,Why is word of mouth strong?,Paid adverts|Famous faces|Trusted friends,2,,,Friends are trusted. Paid adverts and famous faces are less personal.
+538,22,multiple_choice,exercise,535,Good reward for sending a friend?,Free coffee|Secret rules|Heavy paperwork,0,,,A small clear reward works. Secret rules or heavy paperwork deter people.
+539,22,multi_select,exercise,535,What sparks word of mouth?,Hidden fees|Great service|Memorable moments|Broken promises,1|2,,,People share what delights them.
+540,22,select_blank,exercise,535,State referral rules ___.,vaguely|clearly|secretly,1,,,Both people need to know the reward.
+541,22,true_false,preview,542,Keeping buyers supports steady growth.,,true,,,True. Loyal people return and recommend.
+542,22,multiple_choice,main,,Agreeing to get messages?,Opt-out|Disclosure|Opt-in,2,,,Opt-in. Opt-out withdraws; disclosure admits payment.
+543,22,multiple_choice,exercise,542,Grouping by shared traits?,Segmentation|Deliverability|Attention,0,,,Segmentation. Deliverability is arrival; attention is interest.
+544,22,multiple_choice,exercise,542,Keeping customers buying?,Churn|Retention|Reach,1,,,Retention. Churn is losing them; reach counts viewers.
+545,22,match_pairs,exercise,542,Match the term.,Deliverability↔Reaching the inbox|Retention↔Keeping buyers|Referral program↔Rewarding introductions,,,,Keeping customers close.
+546,22,match_pairs,exercise,542,Match each term to its meaning.,Subject line↔Email title|Click-through rate↔Share who clicked|Marketing automation↔Triggered messages,,,,"Review: Subject line, Click-through rate, Marketing automation and their meanings."
+547,22,match_pairs,exercise,542,Pair each word with its sense.,Abandoned cart↔Unpaid items|Email authentication↔Sender proof|Loyalty program↔Return rewards|Net Promoter Score↔Recommendation score,,,,"Review: Abandoned cart, Email authentication, Loyalty program and their meanings."
+548,23,true_false,preview,549,An ad campaign is goal-driven ads.,,true,,,True. It has a fixed ad budget.
+549,23,multiple_choice,main,,What is an ad campaign?,Single post|Price list|Goal-driven ads,2,,,Advertising run toward one goal. A single post or price list isn't a campaign.
+550,23,select_blank,exercise,549,Money limit for ads: ad ___.,budget|rank|cost,0,,,A budget caps total spend. A rank is position; cost is what you paid.
+551,23,multiple_choice,exercise,549,Good time to start advertising?,Page missing|Page ready|Offer unclear,1,,,When the page is ready. A page missing or offer unclear wastes money.
+552,23,multiple_choice,exercise,549,What should an ad campaign have?,No goal|Many goals|One goal,2,,,One goal. With no goal or many goals you can't judge.
+553,23,multi_select,exercise,549,"Before advertising, know?",Your budget|Rival passwords|Lucky numbers|Your audience,3|0,,,Both shape the campaign.
+554,23,select_blank,exercise,549,Start advertising with a small ___.,test|blitz|loan,0,,,Learn before spending more.
+555,23,true_false,preview,556,CPC is the price of one click.,,true,,,True. CPM is per thousand views.
+556,23,multiple_choice,main,,What does CPC mean?,Purchase count|Click price|Price code,1,,,Cost per click; CPM is cost per thousand. Not a purchase count or price code.
+557,23,select_blank,exercise,556,"Price of 1,000 views: ___.",CPC|Tax|CPM,2,,,"M stands for mille, Latin for thousand."
+558,23,select_blank,exercise,556,One ad shown once: one ___.,impression|conversion|click,0,,,Seeing is not clicking.
+559,23,multiple_choice,exercise,556,$20 for 40 clicks: CPC?,$2|$0.50|$20,1,,,20 divided by 40.
+560,23,multiple_choice,exercise,556,"$10 CPM, 3,000 views cost?",$10|$300|$30,2,,,Three thousand-view blocks times $10.
+561,23,multiple_choice,exercise,556,When is cost per click charged?,Ad clicked|Ad drafted|Ad viewed,0,,,When clicked. An ad drafted or merely viewed isn't charged.
+562,23,match_pairs,exercise,556,Match the term.,CPC↔Price per click|CPM↔Price per thousand|Impression↔One showing,,,,Basic ad pricing.
+563,23,multi_select,exercise,556,Cost per thousand relates to?,Staff count|Views|Awareness goals|Exact sales,1|2,,,It prices being seen.
+564,23,true_false,preview,565,An ad auction is an instant contest.,,true,,,True. Bid and ad quality decide what shows.
+565,23,multiple_choice,main,,What is an ad auction?,Fixed price|Instant contest|Monthly rental,1,,,"A contest, such as two shops bidding on ""bike repair"". No fixed price or monthly rental."
+566,23,select_blank,exercise,565,Most you'll pay per click: ___.,tag|rank|bid,2,,,It is your maximum.
+567,23,multiple_choice,exercise,565,Does highest bid always win?,No|Yes|Only at night,0,,,"No; quality counts too. ""Yes"" ignores it, and it isn't only at night."
+568,23,multiple_choice,exercise,565,What improves ad quality?,Capital letters|Relevance|Exaggeration,1,,,Relevance. Capital letters and exaggeration annoy.
+569,23,multi_select,exercise,565,Auction outcome depends on?,Ad quality|Office size|Logo age|Bid,3|0,,,Platforms combine price and usefulness.
+570,23,multiple_choice,exercise,565,When does an ad auction run?,Monthly|At signup|Each showing,2,,,"It runs each time an ad space is filled, in search and social feeds."
+571,23,select_blank,exercise,565,Better ad quality can lower your ___.,cost|reach|age,0,,,Relevant ads often pay less per click.
+572,24,true_false,preview,573,PPC means paying for each click.,,true,,,True. Sponsored search results work this way.
+573,24,multiple_choice,main,,What is PPC?,Monthly rent|Click payments|Per printing,1,,,Pay-per-click: you pay per click. It isn't monthly rent or per printing.
+574,24,select_blank,exercise,573,A paid search listing: ___ result.,organic|local|sponsored,2,,,It is marked as paid.
+575,24,multiple_choice,exercise,573,Why are search ads powerful?,Active searchers|Always free|No rivals,0,,,"Searchers are actively looking. They aren't always free, and you have rivals."
+576,24,multiple_choice,exercise,573,Pay-per-click views without clicks cost?,Double|Nothing|Daily rent,1,,,"Nothing: you pay for clicks, not double or daily rent."
+577,24,multi_select,exercise,573,A sponsored result needs?,Landing page|Organic rank|Printed flyer|A keyword,3|0,,,Words trigger it; the page receives visitors.
+578,24,select_blank,exercise,573,PPC stands for pay-per-___.,view|copy|click,2,,,Each click is charged.
+579,24,true_false,preview,580,You choose how closely searches must match.,,true,,,True. Settings control this.
+580,24,multiple_choice,main,,What does exact match do?,Narrows searches|Shows everyone|Stops ads,0,,,"Exact is the narrowest keyword match type, broad the widest, phrase in between."
+581,24,select_blank,exercise,580,Widest setting: ___ match.,exact|broad|negative,1,,,It reaches related searches.
+582,24,select_blank,exercise,580,Narrowest match setting: ___ match.,broad|phrase|exact,2,,,Exact match is narrowest. Phrase sits in the middle and broad is widest.
+583,24,multiple_choice,exercise,580,Broad match gives?,Wider reach|Less reach|Exact words only,0,,,"Wider reach, including related searches. Not less reach or exact words only."
+584,24,multiple_choice,exercise,580,Who gains from exact match?,Unlimited spenders|Tight budgets|Nobody,1,,,"Tight budgets waste less. Unlimited spenders care less; ""nobody"" is wrong."
+585,24,multi_select,exercise,580,Broad match can?,Waste spend|Guarantee sales|Block searches|Find searches,3|0,,,Watch what it actually matched.
+586,24,select_blank,exercise,580,Between broad and exact sits ___ match.,negative|lookalike|phrase,2,,,Phrase match shows ads for searches that include your phrase's meaning. Negative blocks; lookalike is an audience.
+587,24,true_false,preview,588,A negative keyword blocks unwanted searches.,,true,,,True. Your ad stays hidden for those.
+588,24,multiple_choice,main,,What is a negative keyword?,Blocking word|Rude review|Priority word,0,,,A blocking word. A rude review is feedback; a priority word doesn't exist here.
+589,24,select_blank,exercise,588,"New-bike shop's negative keyword: ""___"".",new|used|bikes,1,,,"Making ""used"" a negative keyword hides ads from second-hand shoppers."
+590,24,multiple_choice,exercise,588,Why add a negative keyword?,Bid higher|Show more|Save clicks,2,,,To save clicks you'd waste. It doesn't bid higher or show more.
+591,24,multiple_choice,exercise,588,A paid course's negative keyword?,Free|Course|Learn,0,,,"""Free"" seekers rarely buy. ""Course"" and ""learn"" are your buyers' words."
+592,24,multi_select,exercise,588,Where to find a negative keyword?,Search terms|Common mismatches|Top keyword|Product names,0|1,,,"Block what is irrelevant, not what you sell."
+593,25,true_false,preview,594,Audience targeting chooses who sees ads.,,true,,,True. A lookalike audience resembles your current customers.
+594,25,multiple_choice,main,,What is audience targeting?,Writing adverts|Choosing viewers|Setting prices,1,,,Choosing who sees ads. Writing adverts and setting prices are other tasks.
+595,25,select_blank,exercise,594,New people similar to buyers: ___ audience.,organic|negative|lookalike,2,,,The platform finds similar profiles.
+596,25,multiple_choice,exercise,594,Which is a targeting choice?,Location|Font size|Bank balance,0,,,Location. Font size is design; bank balance isn't offered.
+597,25,multiple_choice,exercise,594,A cafe's audience targeting should pick?,Whole world|Nearby people|Only rivals,1,,,Nearby people visit. The whole world is wasteful; only rivals won't buy.
+598,25,multi_select,exercise,594,Targeting can use?,Guessed health secrets|Private messages|Area|Interests,2|3,,,Platforms restrict sensitive targeting.
+599,25,select_blank,exercise,594,Audience targeting that's too narrow limits ___.,spending|speed|reach,2,,,Few people can be shown.
+600,25,true_false,preview,601,Ad creative is the visuals and words.,,true,,,True. Ad fatigue means people tune it out.
+601,25,multiple_choice,main,,What is ad creative?,Ad content|Ad budget|Ad bid,0,,,The ad's content. Ad budget is money; an ad bid is a price limit.
+602,25,select_blank,exercise,601,"Seen too often, ignored: ad ___.",auction|fatigue|budget,1,,,Clicks fall as people tire.
+603,25,multiple_choice,exercise,601,How fight ad fatigue?,Repeat more|Raise volume|Refresh creative,2,,,Refresh creative. To repeat more or raise volume worsens fatigue.
+604,25,multiple_choice,exercise,601,Good ad creative is?,"Clear, relevant|Crowded, vague|Misleading",0,,,"Clear and relevant. Crowded, vague or misleading ads fail."
+605,25,multi_select,exercise,601,Signs of ad fatigue?,Rising frequency|Higher interest|More shares|Falling clicks,3|0,,,The same people have seen enough.
+606,25,select_blank,exercise,601,Test two creatives to see which ___ better.,costs|works|loads,1,,,Data beats opinions.
+607,25,true_false,preview,608,Retargeting reaches past visitors again.,,true,,,True. Ad frequency is how often one person sees it.
+608,25,multiple_choice,main,,What is retargeting?,New audiences|Changing prices|Re-reaching visitors,2,,,Reaching past visitors again. It isn't finding new audiences or changing prices.
+609,25,select_blank,exercise,608,Average times one person sees: ad ___.,frequency|budget|quality,0,,,High values can annoy.
+610,25,multiple_choice,exercise,608,Who is retargeted?,Total strangers|Past site visitors|Competitor staff,1,,,Past site visitors. Total strangers and competitor staff showed no interest.
+611,25,multiple_choice,exercise,608,"900 views, 300 people: frequency?",600|0.3|3,2,,,900 divided by 300.
+612,25,multi_select,exercise,608,Respectful retargeting?,Limited repeats|Honouring choices|Endless following|Ignoring rules,0|1,,,Too much feels creepy.
+613,25,select_blank,exercise,608,Retargeting works on people who already know ___.,you|nothing|rivals,0,,,They have met your business.
+614,25,true_false,preview,615,Ads need watching and adjusting.,,true,,,True. Spend can drift quickly.
+615,25,multiple_choice,main,,Price paid per click?,CPM|CPC|Flat fee,1,,,"CPC. CPM prices 1,000 views; a flat fee ignores clicks."
+616,25,multiple_choice,exercise,615,Word that blocks your ad?,Broad match|Lookalike audience|Negative keyword,2,,,A negative keyword. Broad match widens; a lookalike audience targets similar people.
+617,25,multiple_choice,exercise,615,Ads shown to past visitors?,Retargeting|Indexing|Co-marketing,0,,,Retargeting. Indexing stores pages; co-marketing pairs businesses.
+618,25,match_pairs,exercise,615,Match the term.,CPC↔Click price|Negative keyword↔Blocks searches|Retargeting↔Past visitors,,,,Key ad controls.
+619,25,match_pairs,exercise,615,Match each term to its meaning.,Online review↔Public customer rating|Review response↔Public reply|Word of mouth↔People recommending,,,,"Review: Online review, Review response, Word of mouth and their meanings."
+620,25,match_pairs,exercise,615,Pair each word with its sense.,Referral program↔Rewarded introductions|Ad campaign↔Goal-driven ads|Ad auction↔Instant contest,,,,"Review: Referral program, Ad campaign, Ad auction and their meanings."
+621,25,match_pairs,exercise,615,Connect every idea to its description.,PPC↔Pay per click|Exact match↔Narrow keyword setting|Keyword match type↔Search closeness setting,,,,"Review: PPC, Exact match, Keyword match type and their meanings."
+622,26,true_false,preview,623,A KPI measures progress toward a goal.,,true,,,True. Web analytics measures site visitors.
+623,26,multiple_choice,main,,What is a KPI?,Page design|Goal measure|Logo rule,1,,,A key metric for goal progress. It isn't page design or a logo rule.
+624,26,select_blank,exercise,623,Measuring visitor behaviour: web ___.,marketing|research|analytics,2,,,"Web analytics. ""Web marketing"" and ""web research"" don't mean measuring visitors."
+625,26,multiple_choice,exercise,623,Best KPI for a bookings goal?,New reservations|Logo views|Page age,0,,,New reservations track the goal. Logo views and page age don't.
+626,26,multiple_choice,exercise,623,What is a metric?,A slogan|Measured number|A goal,1,,,A measured number. A slogan is wording; a goal is a target.
+627,26,multi_select,exercise,623,Web analytics can show?,Staff mood|Pages visited|Visit sources|Visitors' thoughts,1|2,,,"It records actions, not minds."
+628,26,select_blank,exercise,623,A KPI should link to a ___.,vanity metric|trend|goal,2,,,A KPI tracks a goal. A vanity metric or trend alone guides nothing.
+629,26,true_false,preview,630,UTM parameters are labels on links.,,true,,,True. They record each click's source.
+630,26,multiple_choice,main,,What are UTM parameters?,Link labels|Printer settings|Tax codes,0,,,Labels recording each traffic source. Not printer settings or tax codes.
+631,26,select_blank,exercise,630,Where visitors came from: traffic ___.,price|source|volume,1,,,"Email, search or ad."
+632,26,select_blank,exercise,630,UTM parameters sit at the link's ___.,start|logo|end,2,,,They follow the web address.
+633,26,multiple_choice,exercise,630,Which is a traffic source?,Newsletter|Office chair|Profit,0,,,A newsletter sends visitors. An office chair or profit doesn't.
+634,26,multi_select,exercise,630,UTM labels can record?,Passwords|Card numbers|Source|Campaign name,2|3,,,Never put private details in links.
+635,26,select_blank,exercise,630,Consistent UTM parameters keep reports ___.,short|tidy|hidden,1,,,Consistent labels keep reports tidy. Being short or hidden doesn't.
+636,26,true_false,preview,637,Attribution decides which marketing gets credit.,,true,,,True. Last click credits only the final step.
+637,26,multiple_choice,main,,What is attribution?,Buying ads|Blaming staff|Assigning credit,2,,,Giving credit to marketing. It isn't buying ads or blaming staff.
+638,26,select_blank,exercise,637,Crediting only the final step: last ___.,click|view|bid,0,,,Earlier contacts get nothing.
+639,26,multiple_choice,exercise,637,A weakness of last click?,Always free|Ignores earlier|Counts twice,1,,,"It ignores earlier contacts. It isn't always free, nor counts twice."
+640,26,multiple_choice,exercise,637,"Beyond attribution, what helps?",Guess weekly|Count logos|Ask customers,2,,,Ask customers. To guess weekly or count logos teaches nothing.
+641,26,multi_select,exercise,637,Why is attribution imperfect?,Privacy limits|Perfect tracking|Single visits|Many contacts,3|0,,,Not every step is visible.
+642,26,select_blank,exercise,637,"Treat attribution as a ___, not proof.",clue|proof|rule,0,,,It is a clue. Attribution is neither proof nor a rule.
+643,27,true_false,preview,644,Getting a new customer costs money.,,true,,,True. Time and ads add up.
+644,27,multiple_choice,main,,What is customer acquisition cost?,Product price|Winning cost|Staff salary,1,,,The cost of winning one. Product price and staff salary are different figures.
+645,27,select_blank,exercise,644,"$500, 10 customers: acquisition cost ___.",$5|$500|$50,2,,,500 divided by 10.
+646,27,multiple_choice,exercise,644,$900 wins 30 customers. Cost each?,$30|$90|$3,0,,,900 divided by 30.
+647,27,multiple_choice,exercise,644,Which lowers acquisition cost?,Wasted ads|More referrals|Slow replies,1,,,More referrals cost little. Wasted ads and slow replies raise cost.
+648,27,multi_select,exercise,644,What goes into customer acquisition cost?,Ad spend|Sales effort|Buyer's salary|Product price,0|1,,,Count what you spent to win them.
+649,27,true_false,preview,650,Lifetime value is a customer's total profit.,,true,,,True. Gross margin is sales minus direct cost.
+650,27,multiple_choice,main,,What is customer lifetime value?,Customer's age|First receipt|Total profit,2,,,Total profit expected. Not the customer's age or first receipt.
+651,27,select_blank,exercise,650,Sales minus direct cost: gross ___.,margin|reach|turnover,0,,,It shows what's left to cover other costs.
+652,27,multiple_choice,exercise,650,"$20 profit, 10 visits: lifetime value?",$30|$200|$2,1,,,20 times 10.
+653,27,multiple_choice,exercise,650,"Sell $50, cost $30: gross margin?",$80|$30|$20,2,,,50 minus 30.
+654,27,multiple_choice,exercise,650,Acquisition cost: ideally?,Below lifetime value|Above it|All profit,0,,,"Below lifetime value. Above it, or spending all profit, loses money."
+655,27,multi_select,exercise,650,Lifetime value grows with?,More refunds|Repeat purchases|Better margin|Higher churn,1|2,,,"Loyal, profitable buyers add up."
+656,27,select_blank,exercise,650,Low margin means less room for ___.,profit|ads|discount fees,1,,,Thin margins leave little for ads. More profit or discount fees don't fit.
+657,27,true_false,preview,658,ROAS is sales divided by ad cost.,,true,,,True. ROI is profit divided by cost.
+658,27,multiple_choice,main,,What is ROAS?,Visit count|Profit margin|Sales ratio,2,,,A sales-to-ad-cost ratio. Visit count and profit margin measure other things.
+659,27,select_blank,exercise,658,$400 sales from $100 ads: ROAS ___.,4|40|0.25,0,,,400 divided by 100.
+660,27,select_blank,exercise,658,$50 profit on $100: ROI ___.,5%|50%|200%,1,,,50 divided by 100.
+661,27,multiple_choice,exercise,658,"$600 sales, $200 ads: ROAS?",400|30|3,2,,,600 divided by 200.
+662,27,multiple_choice,exercise,658,ROI uses which figure?,Profit|Revenue|Followers,0,,,Profit. Revenue ignores costs; followers aren't money.
+663,27,multi_select,exercise,658,Why can high ROAS still lose?,Free ads|Thin margins|Other costs|Excess profit,1|2,,,Sales are not profit.
+664,27,match_pairs,exercise,658,Match each term to its definition.,ROAS↔Sales over ad cost|ROI↔Profit over cost,,,,"One counts sales, one profit."
+665,27,true_false,preview,666,Tracking links numbers to decisions.,,true,,,True. You can move money wisely.
+666,27,multiple_choice,main,,Tracking labels on a link?,Page summaries|UTM parameters|Captions,1,,,UTM parameters record sources. Page summaries and captions don't.
+667,27,multiple_choice,exercise,666,Spend per new customer is called?,Gross margin|Frequency|Acquisition cost,2,,,Acquisition cost. Gross margin is profit after direct cost; frequency counts views.
+668,27,multiple_choice,exercise,666,Sales divided by ad cost?,ROAS|CPM|KPI,0,,,Return on ad spend.
+669,27,match_pairs,exercise,666,Match the term.,Attribution↔Assigning credit|Customer acquisition cost↔Price of a buyer|UTM parameters↔Link labels,,,,Tracking basics.
+670,27,match_pairs,exercise,666,Match each term to its meaning.,Audience targeting↔Choosing viewers|Lookalike audience↔Similar people|Ad creative↔Visuals and words,,,,"Review: Audience targeting, Lookalike audience, Ad creative and their meanings."
+671,27,match_pairs,exercise,666,Pair each word with its sense.,Ad fatigue↔Tuning out|Retargeting↔Reaching past visitors|Ad frequency↔Views per person|Last click↔Final step credit,,,,"Review: Ad fatigue, Retargeting, Ad frequency and their meanings."
+672,28,true_false,preview,673,An A/B test compares two versions.,,true,,,True. Change one thing to learn the cause.
+673,28,multiple_choice,main,,What is an A/B test?,Customer interview|Version comparison|Price review,1,,,Comparing two versions. A customer interview or price review differs.
+674,28,select_blank,exercise,673,"To learn the cause, make one ___.",guess|budget|change,2,,,Otherwise you can't tell what worked.
+675,28,multiple_choice,exercise,673,Good A/B test idea?,Button texts|Different months|Unrelated products,0,,,Button texts: one difference. Different months or unrelated products mix causes.
+676,28,multiple_choice,exercise,673,Who should see each version?,Only friends|Random groups|Different countries,1,,,Random groups compare fairly. Only friends or different countries bias results.
+677,28,order,exercise,673,"Order test steps, first to last.",Choose one change|Run both versions|Compare results,,,,"Plan, run, then judge."
+678,28,multi_select,exercise,673,A fair A/B test has?,Many changes|Swapped goals|Same period|One difference,2|3,,,Keep everything else alike.
+679,28,true_false,preview,680,Sample size is how many you counted.,,true,,,True. Small samples can reflect random chance.
+680,28,multiple_choice,main,,What is sample size?,Box size|Sample price|Observation count,2,,,Sample size is how many people or actions; small ones reflect random chance.
+681,28,select_blank,exercise,680,Luck causing a difference: random ___.,chance|access|order,0,,,It can mimic a real effect.
+682,28,multiple_choice,exercise,680,Which sample size is most trustworthy?,"200 visitors|2,000 visitors|20 visitors",1,,,"2,000 visitors beat 200 visitors or 20 visitors by reducing luck."
+683,28,multiple_choice,exercise,680,Sample size of 3 sales gives?,Clear winner|Proven trend|Too little,2,,,Too little. Three sales give no clear winner or proven trend.
+684,28,multi_select,exercise,680,"Against random chance, you should?",Run longer|Gather more|Stop early|Ignore totals,0|1,,,A larger sample size guards against lucky moments.
+685,28,select_blank,exercise,680,Larger sample size reduces ___ error.,chance|bias|measurement,0,,,More data reduces chance error. Bias and measurement mistakes can remain.
+686,28,true_false,preview,687,Friction is anything that slows action.,,true,,,True. Funnel analysis finds where people leave.
+687,28,select_blank,main,,Anything slowing action is ___.,reach|friction|context,1,,,Friction blocks action. Funnel analysis finds where; conversion rate optimization fixes it.
+688,28,select_blank,exercise,687,Finding where people leave: funnel ___.,report|chart|analysis,2,,,Funnel analysis compares steps. A funnel report or chart isn't the term.
+689,28,multiple_choice,exercise,687,Which adds friction?,Forced account creation|Guest checkout|Saved address,0,,,Forced account creation adds steps. Guest checkout and a saved address remove them.
+690,28,multiple_choice,exercise,687,Where fix first?,Prettiest page|Biggest drop-off|Random page,1,,,The biggest drop-off. The prettiest page or random page may lose few.
+691,28,multi_select,exercise,687,Reducing friction can mean?,Extra logins|Shorter form|Clearer prices|More pop-ups,1|2,,,Make the path easy.
+692,28,multiple_choice,exercise,687,Conversion rate optimization means?,Buying visitors|Raising prices|Improving pages,2,,,Improving pages so more act. It isn't buying visitors or raising prices.
+693,29,true_false,preview,694,AI can produce text and images.,,true,,,True. You still check the result.
+694,29,multiple_choice,main,,What is generative AI?,Content software|Antivirus software|Accounting software,0,,,Software that writes a first draft. Antivirus software protects; accounting software records money.
+695,29,select_blank,exercise,694,AI's first version is a ___.,decision|draft|publication,1,,,A draft needs checking. It isn't a final decision or publication.
+696,29,multiple_choice,exercise,694,Good AI task?,Signing contracts|Inventing reviews|Drafting ideas,2,,,Drafting ideas. Don't let it handle signing contracts or inventing reviews.
+697,29,multiple_choice,exercise,694,After AI writes a draft?,"Edit, check|Publish now|Add hype",0,,,Edit and check. Don't publish now or just add hype.
+698,29,multi_select,exercise,694,Sensible generative AI uses?,Fake praise|Impersonate customers|Brainstorm ideas|Summarize feedback,2|3,,,Generative AI must not invent proof.
+699,29,select_blank,exercise,694,Add your own experience so a draft sounds ___.,generic|human|legal,1,,,Generic text blends in.
+700,29,true_false,preview,701,A prompt is your instruction to AI.,,true,,,True. Context tells it about your business.
+701,29,multiple_choice,main,,What is a prompt?,AI reply|AI subscription|AI instructions,2,,,Your instructions to AI. The AI reply is its output; an AI subscription is payment.
+702,29,select_blank,exercise,701,Background about your buyers is ___.,context|churn|reach,0,,,It helps the answer fit.
+703,29,multiple_choice,exercise,701,Which prompt is clearer?,Write stuff|Three garden posts|Marketing,1,,,"""Three garden posts"" is specific. ""Write stuff"" and ""marketing"" are vague."
+704,29,multiple_choice,exercise,701,Useful context to add?,"Rival's text|Buyer emails|Audience, tone",2,,,Audience and tone guide the answer. A rival's text copies them; buyer emails are private.
+705,29,multi_select,exercise,701,A good prompt states?,Audience|Customer emails|Praise words|Task,3|0,,,Both shape the output.
+706,29,select_blank,exercise,701,"If output misses, add more ___.",context|capitals|pressure,0,,,Refine step by step.
+707,29,true_false,preview,708,An AI hallucination is confident falsehood.,,true,,,True. Fact-check claims before using them.
+708,29,multiple_choice,main,,What is an AI hallucination?,Slow reply|Confident falsehood|Refused request,1,,,Confident falsehood; protect customer data and check your chatbot. Not a slow reply or refused request.
+709,29,multiple_choice,exercise,708,What is a chatbot?,Search ranking|Video editor|Answering program,2,,,An answering program. It isn't a search ranking or video editor.
+710,29,multiple_choice,exercise,708,How do you verify AI claims?,Check sources|Ask again|Trust tone,0,,,A fact check means checking a reliable source. Asking again or trusting the tone lets errors through.
+711,29,multiple_choice,exercise,708,Before pasting customer data?,Paste everything|Check permission|Post publicly,1,,,Check permission first. Don't paste everything or post publicly.
+712,29,multiple_choice,exercise,708,A good chatbot gives?,Endless loops|Pretend staff|Human contact,2,,,A human contact. Endless loops or pretend staff frustrate.
+713,29,multiple_choice,exercise,708,Should a chatbot pose as human?,No|Yes|If friendly,0,,,"No. Saying yes, even if friendly, deceives people."
+714,29,multi_select,exercise,708,Always verify which AI outputs?,Nothing|Only spelling|Prices|Legal claims,2|3,,,Errors there cost money or trust.
+715,29,select_blank,exercise,708,Chatbot or realistic AI video: ___.,label it|hide edits|credit staff,0,,,Say it is AI. EU law requires telling chatbot users and disclosing deepfakes. Hiding edits or crediting staff misleads.
+716,30,true_false,preview,717,Consent means permission for data use.,,true,,,True. First-party data is given to you directly.
+717,30,multiple_choice,main,,What is consent?,Assumed permission|Hidden rule|Free permission,2,,,"Permission to use personal data, freely given. Assumed permission or a hidden rule isn't it."
+718,30,select_blank,exercise,717,Email addresses are ___ data.,personal|anonymous|public,0,,,"They can identify someone, so they are neither anonymous nor free to publish."
+719,30,select_blank,exercise,717,Data customers give you: ___-party data.,third|first|public,1,,,It comes straight from them.
+720,30,multiple_choice,exercise,717,Which is personal data?,Opening hours|Visitor total|Home address,2,,,A home address identifies someone. Opening hours and a visitor total don't.
+721,30,multiple_choice,exercise,717,Valid consent is?,Freely given|Assumed forever|Buried text,0,,,Freely given. Assumed forever or buried text isn't valid.
+722,30,multiple_choice,exercise,717,Which is first-party data?,Bought list|Own records|Guessed profiles,1,,,Your own records. A bought list or guessed profiles aren't given to you.
+723,30,multi_select,exercise,717,Good data habits?,Keep forever|Collect less|Protect it|Sell secretly,1|2,,,Less data means less risk.
+724,30,select_blank,exercise,717,Personal data rules vary by ___.,company|industry only|country,2,,,Rules vary by country. Company or industry only is too narrow.
+725,30,true_false,preview,726,A cookie stores data in browsers.,,true,,,True. A third-party cookie comes from another site's service.
+726,30,multiple_choice,main,,What is a cookie here?,Browser file|Saved password|Email attachment,0,,,A browser file. It isn't a saved password or email attachment.
+727,30,select_blank,exercise,726,A cookie from another site: ___-party.,first|third|fourth,1,,,An outside service set it.
+728,30,multiple_choice,exercise,726,What can a cookie remember?,Your handwriting|Cash purchases|Cart contents,2,,,Cart contents. It can't see handwriting or what you buy with cash.
+729,30,multiple_choice,exercise,726,Can Chrome users block a third-party cookie?,Yes|No|Only shops,0,,,"Yes, users have the choice. ""No"" and ""only shops"" are wrong."
+730,30,multi_select,exercise,726,Cookie good practice?,Hide them|Ignore rules|Explain use|Respect choices,2|3,,,Many places require consent.
+731,30,select_blank,exercise,726,Many browsers block a third-party ___.,email|cookie|image,1,,,Safari and Firefox limit them.
+732,30,true_false,preview,733,A misleading claim gives a false impression.,,true,,,True. Fake reviews are banned; email laws set duties.
+733,30,multiple_choice,main,,What is a misleading claim?,Honest price|Clear guarantee|False impression,2,,,A false impression. An honest price or clear guarantee informs.
+734,30,select_blank,exercise,733,Invented customer praise is a fake ___.,review|budget|cart,0,,,It deceives buyers.
+735,30,multiple_choice,exercise,733,Which US agency bans fake reviews?,Post office|FTC|Tax office,1,,,The FTC. The post office delivers mail; the tax office collects taxes.
+736,30,multiple_choice,exercise,733,Which is misleading?,Tax included|Real photo|Hidden charges,2,,,Hidden charges mislead. Tax included and a real photo inform.
+737,30,multiple_choice,exercise,733,US marketing email needs opt-out and?,Postal address|Home phone|Price list,0,,,US CAN-SPAM law needs a postal address and opt-outs honoured within 10 business days. CASL (Canada) and GDPR (EU) have consent rules.
+738,30,multi_select,exercise,733,Honest advertising?,Invented urgency|Hidden conditions|Provable claims|Clear terms,2|3,,,You should be able to back claims.
+739,30,select_blank,exercise,733,Avoid a misleading claim: show ___.,urgency|evidence|logos,1,,,"Without proof, it may be a misleading claim."
+740,30,true_false,preview,741,Testing and honesty both build results.,,true,,,True. Learn carefully and stay truthful.
+741,30,multiple_choice,main,,Comparing two versions?,Survey|Funnel analysis|A/B test,2,,,An A/B test. A survey asks opinions; funnel analysis finds drop-offs.
+742,30,multiple_choice,exercise,741,Software that creates content?,Generative AI|Web analytics|Structured data,0,,,Generative AI. Web analytics measures visitors; structured data labels content.
+743,30,multiple_choice,exercise,741,Confident but made-up AI answer?,Attribution|Hallucination|Impression,1,,,Hallucination. Attribution assigns credit; an impression is one showing.
+744,30,match_pairs,exercise,741,Match the term.,Consent↔Free permission|Fake review↔Invented praise|A/B test↔Compare versions,,,,Testing and trust.
+745,30,match_pairs,exercise,741,Match each term to its meaning.,Customer acquisition cost↔Cost to win|Customer lifetime value↔Total expected profit|Gross margin↔Sales minus costs,,,,"Review: Customer acquisition cost, Customer lifetime value, Gross margin and their meanings."
+746,30,match_pairs,exercise,741,Pair each word with its sense.,ROI↔Profit versus cost|Sample size↔Number measured|Friction↔Slows action,,,,"Review: ROI, Sample size, Friction and their meanings."
+747,30,match_pairs,exercise,741,Connect every idea to its description.,Conversion rate optimization↔Improving action share|Prompt↔AI instruction|Chatbot↔Answering program,,,,"Review: Conversion rate optimization, Prompt, Chatbot and their meanings."
+748,30,match_pairs,exercise,741,Which meaning fits each term?,Personal data↔Identifies someone|First-party data↔Given directly|Cookie↔Browser file,,,,"Review: Personal data, First-party data, Cookie and their meanings."
+749,30,match_pairs,exercise,741,Link the terms to definitions.,Third-party cookie↔Another site's file|Misleading claim↔False impression|FTC↔US consumer agency,,,,"Review: Third-party cookie, Misleading claim, FTC and their meanings."
+750,1,multiple_choice,exam,,Why pay to skip queues?,Logo changed|Disliking money|Saving time,2,,,"Customer value weighs gain against money, time and effort."
+751,1,true_false,exam,,A local paper praises your shop unpaid: earned media.,,true,,,Others gave that attention without payment.
+752,2,multiple_choice,exam,,Lessons only for left-handed adults are a?,Niche|Funnel|Channel,0,,,A narrow group with a shared need.
+753,2,multiple_choice,exam,,"'Mina, 30-minute lunch, hates queues' is a?",Testimonial|Persona|Value proposition,1,,,A made-up profile of a typical buyer.
+754,3,multiple_choice,exam,,Which question gets stories?,Was it?|You paid?|Why us?,2,,,An open question invites detail.
+755,3,true_false,exam,,Reading public town posts is social listening.,,true,,,You learn from what people say openly.
+756,4,multiple_choice,exam,,Someone first notices your van. Stage?,Awareness|Decision|Consideration,0,,,They have only just learned you exist.
+757,4,multiple_choice,exam,,Someone asks for a quote: a?,Persona|Lead|Niche,1,,,They showed interest and can be reached.
+758,5,multiple_choice,exam,,Only your bakery delivers before 6am. This is?,Anchoring|Repurposing|Differentiation,2,,,A clear difference buyers can notice.
+759,5,true_false,exam,,'Dry laptop in heavy rain' describes a feature.,,false,,,"It is the gain to the buyer, so a benefit."
+760,6,multiple_choice,exam,,One color everywhere builds?,Recognition|Retargeting|Segmentation,0,,,Repeating one look helps people know you.
+761,6,multiple_choice,exam,,Neighbours say a plumber always turns up. This is?,Brand identity|Reputation|Brand voice,1,,,What others say about behaviour.
+762,7,multiple_choice,exam,,'Refunded if streaks remain' is a?,Testimonial|Headline|Guarantee,2,,,It promises to put things right.
+763,7,multiple_choice,exam,,$90 shown first makes $50 seem fair. Effect?,Anchoring|Bundling|Upselling,0,,,The first number shapes judgement.
+764,8,multiple_choice,exam,,'Book now' is a?,Story|Call to action|Benefit,1,,,It tells the reader the next step.
+765,8,true_false,exam,,A client's own words used with permission: a testimonial.,,true,,,It reports a real experience.
+766,9,multiple_choice,exam,,'20 new clients' still lacks which SMART part?,Measure|Number|Deadline,2,,,Without a date you can't tell when to check.
+767,9,multiple_choice,exam,,A table of dates and post topics is a?,Content calendar|Marketing funnel|Brand voice,0,,,It says what to publish and when.
+768,10,true_false,exam,,A piano-lesson advert should open a page with many goals.,,false,,,Send it to a page with one action.
+769,10,multiple_choice,exam,,200 see your form and 10 book. Rate?,10%|5%|2%,1,,,10 divided by 200 is 0.05.
+770,11,multiple_choice,exam,,A new page has no links. Risk?,Higher cost|Email bounces|Never discovered,2,,,Crawlers follow links to find pages.
+771,11,multiple_choice,exam,,A visitor clicks your unpaid search listing. Fee?,Nothing|Per click|Per view,0,,,Organic results are not bought.
+772,12,multiple_choice,exam,,A club you sponsor links to you. This is?,Title tag|Backlink|Keyword,1,,,A link from another website.
+773,13,multiple_choice,exam,,You move shop. What must match everywhere?,Captions|Ad bids|NAP,2,,,"Name, address and phone."
+774,13,true_false,exam,,A nearer cafe may rank higher on a map search.,,true,,,Distance is one local ranking factor.
+775,14,multiple_choice,exam,,"Someone reads your hours in results, leaves. Term?",Zero-click search|Abandoned cart|Ad fatigue,0,,,They got the answer without visiting.
+776,14,true_false,exam,,AI Overviews require a special AI file.,,false,,,Google asks for no special files.
+777,15,multiple_choice,exam,,A paint shop posts a priming guide. Tactic?,Cold calling|Content marketing|Upselling,1,,,Useful material draws buyers in.
+778,15,multiple_choice,exam,,Which guide stays useful?,Weekend sale|Today's hours|Saw care,2,,,How to care for a saw doesn't expire.
+779,16,multiple_choice,exam,,'Your plant is drowning!' opens a clip. A?,Hook|Caption style|Disclosure,0,,,An opening that makes people keep watching.
+780,17,multiple_choice,exam,,300 people see your unpaid post. This is?,Paid reach|Organic reach|Ad frequency,1,,,No money bought those views.
+781,17,multiple_choice,exam,,Likes doubled but nothing you do changes. Likely?,Target market|Conversion|Vanity metric,2,,,It looks good but guides no decision.
+782,18,true_false,exam,,A creator's post about free cafe food needs disclosure.,,true,,,A free meal is a gift that can sway them.
+783,18,multiple_choice,exam,,A customer films your cake at home. This is?,User-generated content|Owned advert|Lead magnet,0,,,A customer made it.
+784,19,multiple_choice,exam,,Ticking an empty box for news is?,Churn|Opt-in|Retargeting,1,,,An active yes to messages.
+785,20,multiple_choice,exam,,"2,000 emails arrive and 40 people click. Rate?",4%|20%|2%,2,,,"40 divided by 2,000."
+786,20,true_false,exam,,A login just to unsubscribe is good practice.,,false,,,Leaving should take one easy step.
+787,21,multiple_choice,exam,,You had 200 members and 8 quit. Churn?,4%|8%|25%,0,,,8 divided by 200.
+788,22,true_false,exam,,A free dessert for a Google review: allowed.,,false,,,Google bans rewards for reviews.
+789,22,multiple_choice,exam,,Best reply to a late-arrival review?,Blame them|Offer fix|Stay silent,1,,,Calm words and a route to solve it.
+790,23,multiple_choice,exam,,"$8 per 1,000 ad views is a?",CPC|ROI|CPM,2,,,A price per thousand showings.
+791,23,multiple_choice,exam,,$30 bought 60 clicks. Price per click?,$0.50|$2|$30,0,,,30 divided by 60.
+792,24,multiple_choice,exam,,A paid course keeps matching 'free'. Add?,Broad match|Negative keyword|Higher bid,1,,,It blocks those searches.
+793,25,multiple_choice,exam,,Last week's visitors now see your ad. Tactic?,Lookalike|Indexing|Retargeting,2,,,Advertising again to earlier visitors.
+794,27,multiple_choice,exam,,"Spent $1,000 and won 20 clients. Cost each?",$50|$20|$500,0,,,"1,000 divided by 20."
+795,27,multiple_choice,exam,,Ads cost $300 and brought $900 in sales. ROAS?,2|3|6,1,,,900 divided by 300.
+796,28,true_false,exam,,Changing price and photo together gives a clean A/B test.,,false,,,You can't tell which change mattered.
+797,28,true_false,exam,,Two sales against one proves a winner.,,false,,,So few could be random chance.
+798,29,multiple_choice,exam,,AI cites a law that doesn't exist?,Impression|Attribution|Hallucination,2,,,A confident invented answer.
+799,30,multiple_choice,exam,,Which identifies a customer?,Phone number|Page views|Stock level,0,,,A phone number is personal data.
+800,30,true_false,exam,,US rules allow buying five-star reviews.,,false,,,The FTC rule bans buying fake or sentiment-conditioned reviews.
