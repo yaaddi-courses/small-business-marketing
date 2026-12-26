@@ -6,7 +6,7 @@
   "file": "small-business-marketing.yaaddi",
   "yaaddiFile": "small-business-marketing.yaaddi",
   "minAppVersion": "1.2.0",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "tags": [
     "marketing",
     "small-business",
@@ -19,6 +19,11 @@
       "version": "1.0.0",
       "date": "2026-12-24",
       "notes": "Initial release: 30 decks, 103 packs, exam questions and Learn more articles."
+    },
+    {
+      "version": "1.0.1",
+      "date": "2026-12-26",
+      "notes": "Restored the original course cover picture."
     }
   ],
   "toc": [
