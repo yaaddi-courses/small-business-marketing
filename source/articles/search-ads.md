@@ -38,7 +38,7 @@ A sponsored result is a search listing an advertiser paid for. It is labelled, s
 
 Here is a week for a paid cooking class.
 
-1. Keyword: "evening cooking class" on exact match.
+1. Keyword: "evening cooking class" on broad match.
 2. Budget: $10 a day.
 3. The report shows clicks for "free cooking class".
 4. Add "free" as a negative keyword.

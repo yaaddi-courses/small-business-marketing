@@ -42,7 +42,7 @@ Website and Search,Pages That Rank,Review: your site and SEO,3,Landing page|SEO|
 Website and Search,Local Search,Google Business Profile,2,Google Business Profile|Map results,Google Business Profile,teach,285
 Website and Search,Local Search,What helps you show up nearby?,3,Local SEO|Relevance|Distance|Prominence,Local SEO|Prominence,teach,292
 Website and Search,Local Search,Directories and details,3,Business citation|NAP,NAP|Business citation,teach,302
-Website and Search,Search With AI,What are AI answers?,3,AI Overview|Answer engine,AI Overview|Answer engine,teach,309
+Website and Search,Search With AI,What are AI answers?,3,AI Overview|Answer engine,AI Overview|Answer engine|AI Mode,teach,309
 Website and Search,Search With AI,What is a zero-click search?,3,Zero-click search,Zero-click search,teach,316
 Website and Search,Search With AI,How can AI find and cite you?,3,GEO|Direct answer|Structured data,GEO|Structured data,teach,322
 Website and Search,Search With AI,Review: website and search,3,Landing page|Conversion rate|Search intent|Google Business Profile|AI Overview,,review,331
@@ -52,8 +52,8 @@ Content and Social,Content Marketing,"Make once, use many times",3,Repurposing|E
 Content and Social,Short Video,Why short video?,2,Short-form video|Vertical video,Short-form video,teach,363
 Content and Social,Short Video,The first seconds,3,Hook|Watch time,Hook|Watch time,teach,370
 Content and Social,Short Video,Simple to film,3,Sound and captions|Behind the scenes,Captions,teach,377
-Content and Social,Social Media,How do feeds pick posts?,2,Algorithm|Feed|Organic reach,Algorithm|Organic reach,teach,384
-Content and Social,Social Media,What does engagement mean?,2,Engagement|Vanity metric,Engagement|Vanity metric,teach,392
+Content and Social,Social Media,How do feeds pick posts?,2,Algorithm|Feed|Organic reach,Algorithm|Organic reach|Feed,teach,384
+Content and Social,Social Media,What does engagement mean?,2,Engagement|Vanity metric,Engagement|Vanity metric|Metric,teach,392
 Content and Social,Social Media,How do you build community?,3,Community|Replying,Community,teach,399
 Content and Social,Social Media,"Review: content, video and feeds",3,Content marketing|Short-form video|Engagement,,review,406
 Content and Social,Creators and Partners,What is influencer marketing?,3,Creator|Micro-influencer,Influencer marketing|Micro-influencer,teach,414
@@ -62,11 +62,11 @@ Content and Social,Creators and Partners,Partnerships and disclosure,3,Co-market
 Content and Social,Creators and Partners,Events and offline marketing,3,Local event|Printed signs,Offline marketing,teach,434
 Content and Social,Creators and Partners,Review: content and social,3,Content marketing|Hook|Algorithm|Engagement|Disclosure,,review,441
 Keeping Customers,Building an Email List,Why own a list?,2,Email list|Permission,Email marketing|Opt-in,teach,448
-Keeping Customers,Building an Email List,How do people join?,2,Signup form|Welcome email,Welcome email,teach,456
+Keeping Customers,Building an Email List,How do people join?,2,Signup form|Welcome email,Welcome email|Signup form,teach,456
 Keeping Customers,Building an Email List,Segments,3,Segmentation|Personalization,Segmentation|Personalization,teach,463
 Keeping Customers,Emails That Arrive,Subject lines and clicks,3,Subject line|Click-through rate,Subject line|Click-through rate,teach,470
 Keeping Customers,Emails That Arrive,Automated emails,3,Automation|Abandoned cart,Marketing automation|Abandoned cart,teach,477
-Keeping Customers,Emails That Arrive,Deliverability and unsubscribing,3,Deliverability|Unsubscribe|Spam complaint,Deliverability|Email authentication,teach,484
+Keeping Customers,Emails That Arrive,Deliverability and unsubscribing,3,Deliverability|Unsubscribe|Spam complaint,Deliverability|Email authentication|Unsubscribe|Spam complaint,teach,484
 Keeping Customers,Emails That Arrive,Review: email that works,3,Opt-in|Subject line|Deliverability,,review,493
 Keeping Customers,Loyalty and Retention,Why keep customers?,2,Retention|Churn,Retention|Churn,teach,499
 Keeping Customers,Loyalty and Retention,Loyalty programs,3,Loyalty program|Reward,Loyalty program,teach,507
@@ -75,18 +75,18 @@ Keeping Customers,Reviews and Referrals,How do you ask for reviews?,2,Asking for
 Keeping Customers,Reviews and Referrals,How do you handle a bad review?,3,Calm reply|Fix offline,Review response,teach,527
 Keeping Customers,Reviews and Referrals,Referral programs,3,Word of mouth|Referral program,Word of mouth|Referral program,teach,535
 Keeping Customers,Reviews and Referrals,Review: keeping customers,3,Opt-in|Segmentation|Deliverability|Retention|Referral program,,review,542
-Paid Advertising,How Online Ads Work,When should you buy ads?,3,Advertising|Ad budget,Ad campaign,teach,549
+Paid Advertising,How Online Ads Work,When should you buy ads?,3,Advertising|Ad budget,Ad campaign|Ad budget,teach,549
 Paid Advertising,How Online Ads Work,How do you pay?,3,Cost per click|Cost per thousand,CPC|CPM|Impression,teach,556
-Paid Advertising,How Online Ads Work,What is an ad auction?,4,Ad auction|Bid|Ad quality,Ad auction|Bid,teach,565
-Paid Advertising,Search Ads,What is pay-per-click?,3,Pay-per-click|Sponsored result,PPC|Broad match|Exact match,teach,573
-Paid Advertising,Search Ads,Match types,4,Broad match|Exact match,Keyword match type,teach,580
+Paid Advertising,How Online Ads Work,What is an ad auction?,4,Ad auction|Bid|Ad quality,Ad auction|Bid|Ad quality,teach,565
+Paid Advertising,Search Ads,What is pay-per-click?,3,Pay-per-click|Sponsored result,PPC|Broad match|Exact match|Sponsored result,teach,573
+Paid Advertising,Search Ads,Match types,4,Broad match|Exact match,Keyword match type|Phrase match,teach,580
 Paid Advertising,Search Ads,Negative keywords,4,Negative keyword,Negative keyword,teach,588
 Paid Advertising,Social Ads,Who sees your ad?,3,Audience targeting|Lookalike audience,Audience targeting|Lookalike audience,teach,594
 Paid Advertising,Social Ads,What is ad creative?,4,Ad creative|Ad fatigue,Ad creative|Ad fatigue,teach,601
 Paid Advertising,Social Ads,What is retargeting?,4,Retargeting|Frequency,Retargeting|Ad frequency,teach,608
 Paid Advertising,Social Ads,Review: online ads,4,CPC|Negative keyword|Retargeting,,review,615
 "Measure, Tools and Rules",Tracking Results,What should you track?,3,Metric|KPI,KPI|Web analytics,teach,623
-"Measure, Tools and Rules",Tracking Results,Tagging your links,4,UTM parameters|Traffic source,UTM parameters,teach,630
+"Measure, Tools and Rules",Tracking Results,Tagging your links,4,UTM parameters|Traffic source,UTM parameters|Traffic source,teach,630
 "Measure, Tools and Rules",Tracking Results,What is attribution?,4,Attribution|Last click,Attribution|Last click,teach,637
 "Measure, Tools and Rules",Marketing Numbers,What does a customer cost?,3,Customer acquisition cost,Customer acquisition cost,teach,644
 "Measure, Tools and Rules",Marketing Numbers,What is a customer worth?,4,Lifetime value|Margin,Customer lifetime value|Gross margin,teach,650

@@ -1,10 +1,14 @@
 # Showing up and talking with people
 
-**Covers:** Algorithm, Organic reach, Engagement, Vanity metric, Community, Metric
+**Covers:** Algorithm, Feed, Organic reach, Engagement, Vanity metric, Community, Metric
 
 ## What problem does this solve?
 
 You post, and three people see it. The next week hundreds do, and you cannot tell why. Feeds are chosen by software, and knowing roughly how it behaves helps you stay calm and focused.
+
+## Feed {#feed}
+
+A feed is the scrolling list of posts a social app shows you. Most people skim quickly, so your opening line has to earn a pause.
 
 ## Algorithm {#algorithm}
 

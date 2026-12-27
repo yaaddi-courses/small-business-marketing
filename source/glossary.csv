@@ -110,7 +110,7 @@ Word of mouth,People telling other people about a business.,https://en.wikipedia
 Referral program,A scheme that thanks people for bringing in new buyers.,https://en.wikipedia.org/wiki/Referral_marketing,535,reviews-and-referrals#referral-program
 Ad campaign,Several adverts with one shared aim and budget.,https://en.wikipedia.org/wiki/Advertising_campaign,549,how-online-ads-work#ad-campaign
 CPC,Cost per click: what an advertiser pays for one click.,https://en.wikipedia.org/wiki/Pay-per-click,556,how-online-ads-work#cpc
-CPM,Cost per mille: what a thousand showings of an ad cost.,https://en.wikipedia.org/wiki/Cost_per_mille,556,how-online-ads-work#cpm
+CPM,Cost per thousand: what a thousand showings of an ad cost.,https://en.wikipedia.org/wiki/Cost_per_mille,556,how-online-ads-work#cpm
 Impression,One time an ad is shown.,https://en.wikipedia.org/wiki/Impression_(online_media),556,how-online-ads-work#impression
 Ad auction,The split-second competition for an advert space.,https://en.wikipedia.org/wiki/Generalized_second-price_auction,565,how-online-ads-work#ad-auction
 Bid,The top price an advertiser will accept paying.,https://en.wikipedia.org/wiki/Bidding,565,how-online-ads-work#bid
@@ -145,7 +145,7 @@ Personal data,Information that can identify a person.,https://en.wikipedia.org/w
 First-party data,Information people give your business directly.,,717,privacy-and-honest-marketing#first-party-data
 Cookie,A tiny record a website saves on your device.,https://en.wikipedia.org/wiki/HTTP_cookie,726,privacy-and-honest-marketing#cookie
 Third-party cookie,A cookie set by a site other than the one you are visiting.,https://privacysandbox.google.com/blog/privacy-sandbox-next-steps,726,privacy-and-honest-marketing#third-party-cookie
-Misleading claim,A message that leaves buyers believing something untrue.,https://en.wikipedia.org/wiki/False_advertising,733,privacy-and-honest-marketing#misleading-claim
+Misleading claim,A message that leaves buyers believing something untrue.,https://en.wikipedia.org/wiki/False_advertising,733,honest-claims-and-email-laws#misleading-claim
 Consideration,The buying stage where a person compares options before deciding.,https://en.wikipedia.org/wiki/Purchase_funnel,66,the-customer-journey#consideration
 Page speed,How quickly a web page loads for a visitor.,https://en.wikipedia.org/wiki/Web_performance,270,pages-that-rank#page-speed
 Prominence,"How well known a business is, one of the things Google weighs in local results.",https://support.google.com/business/answer/7091,291,local-search#prominence
@@ -155,18 +155,19 @@ Last click,A way of counting that gives all the credit to the final step before 
 AI,Artificial intelligence: software that does tasks which normally need human thinking.,https://en.wikipedia.org/wiki/Artificial_intelligence,308,search-with-ai#ai
 SMART,"A checklist for goals: specific, measurable, achievable, relevant and time-bound.",https://en.wikipedia.org/wiki/SMART_criteria,185,your-marketing-plan#smart
 UTM,The short code that starts tracking labels added to the end of a web link.,https://en.wikipedia.org/wiki/UTM_parameters,629,tracking-results#utm
-FTC,Federal Trade Commission: the United States agency that protects buyers from unfair business practices.,https://en.wikipedia.org/wiki/Federal_Trade_Commission,733,privacy-and-honest-marketing#ftc
+FTC,Federal Trade Commission: the United States agency that protects buyers from unfair business practices.,https://en.wikipedia.org/wiki/Federal_Trade_Commission,733,honest-claims-and-email-laws#ftc
 Phrase match,A keyword setting that shows your ad for searches that include the meaning of your phrase.,https://support.google.com/google-ads/answer/7478529,580,search-ads#phrase-match
 Metric,A number you measure.,https://en.wikipedia.org/wiki/Performance_indicator,391,social-media#metric
-Traffic source,"The place a website visitor came from, such as an email or a search.",https://en.wikipedia.org/wiki/Web_traffic,631,tracking-results#traffic-source
-Sponsored result,"A search listing that an advertiser paid for, marked as an ad.",https://en.wikipedia.org/wiki/Search_engine_marketing,574,search-ads#sponsored-result
-Ad quality,How relevant and useful an ad platform expects your ad to be.,https://en.wikipedia.org/wiki/Quality_Score,568,how-online-ads-work#ad-quality
-Ad budget,The most you plan to spend on adverts.,https://en.wikipedia.org/wiki/Advertising,550,how-online-ads-work#ad-budget
+Traffic source,"The place a website visitor came from, such as an email or a search.",https://en.wikipedia.org/wiki/Web_traffic,630,tracking-results#traffic-source
+Sponsored result,"A search listing that an advertiser paid for, marked as an ad.",https://en.wikipedia.org/wiki/Search_engine_marketing,573,search-ads#sponsored-result
+Ad quality,How relevant and useful an ad platform expects your ad to be.,https://en.wikipedia.org/wiki/Quality_Score,565,how-online-ads-work#ad-quality
+Ad budget,The most you plan to spend on adverts.,https://en.wikipedia.org/wiki/Advertising,549,how-online-ads-work#ad-budget
 Signup form,A short form where people give their details to join a list.,https://en.wikipedia.org/wiki/Opt-in_email,455,building-an-email-list#signup-form
-Unsubscribe,To stop receiving a sender's emails.,https://support.google.com/a/answer/81126,485,emails-that-arrive#unsubscribe
-Spam complaint,A reader reporting your email as spam.,https://support.google.com/a/answer/81126,486,emails-that-arrive#spam-complaint
+Unsubscribe,To stop receiving a sender's emails.,https://support.google.com/a/answer/81126,484,emails-that-arrive#unsubscribe
+Spam complaint,A reader reporting your email as spam.,https://support.google.com/a/answer/81126,484,emails-that-arrive#spam-complaint
 Opt-out,A person's way of saying stop to your messages.,https://en.wikipedia.org/wiki/Opt-out,542,building-an-email-list#opt-out
-AI Mode,Google's chat-style AI search that answers with links and takes follow-up questions.,https://support.google.com/websearch/answer/16011537,312,search-with-ai#ai-mode
-CAN-SPAM,The United States law with rules for commercial email.,https://en.wikipedia.org/wiki/CAN-SPAM_Act_of_2003,737,privacy-and-honest-marketing#can-spam
-CASL,Canada's anti-spam law for commercial electronic messages.,https://ised-isde.canada.ca/site/canada-anti-spam-legislation/en,737,privacy-and-honest-marketing#casl
-GDPR,The European Union's data protection law.,https://europa.eu/youreurope/business/governance-and-sustainability/digital-and-data-compliance/data-protection-gdpr/index_en.htm,737,privacy-and-honest-marketing#gdpr
+AI Mode,Google's chat-style AI search that answers with links and takes follow-up questions.,https://support.google.com/websearch/answer/16011537,309,search-with-ai#ai-mode
+CAN-SPAM,The United States law with rules for commercial email.,https://en.wikipedia.org/wiki/CAN-SPAM_Act_of_2003,733,honest-claims-and-email-laws#can-spam
+CASL,Canada's anti-spam law for commercial electronic messages.,https://ised-isde.canada.ca/site/canada-anti-spam-legislation/en,733,honest-claims-and-email-laws#casl
+GDPR,The European Union's data protection law.,https://europa.eu/youreurope/business/governance-and-sustainability/digital-and-data-compliance/data-protection-gdpr/index_en.htm,733,honest-claims-and-email-laws#gdpr
+Feed,The scrolling list of posts shown by a social app.,https://en.wikipedia.org/wiki/Web_feed,384,social-media#feed

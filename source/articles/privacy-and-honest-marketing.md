@@ -1,74 +1,56 @@
-# Rules that protect people
+# Protecting customer privacy and data
 
-**Covers:** Consent, Personal data, First-party data, Cookie, Third-party cookie, Misleading claim, FTC, CAN-SPAM, CASL, GDPR
+**Covers:** Consent, Personal data, First-party data, Cookie, Third-party cookie
 
 ## What problem does this solve?
 
-People give you an email address or a phone number on trust. Misuse it once and the trust is gone, and you may break the law. A few habits keep you on the right side.
+People share an email address, phone number, or home address on trust. If you collect too much or lose it, that trust disappears and you may break local privacy rules. A few steady habits keep customer data safe and useful.
 
 ## Consent {#consent}
 
-Consent is permission a person gives freely and knowingly. It should be as easy to withdraw as to give.
+Consent is permission a person gives freely and knowingly. Ask before adding someone to a newsletter or tracking list. Unticked boxes beat pre-ticked ones. Withdrawing permission should always be as simple as giving it.
 
 ## Personal data {#personal-data}
 
-Personal data is information that can identify a person, such as a name, address or email. Collect only what you need, protect it and delete it when it is no longer needed.
+Personal data is information that can identify a person, such as a name, email address, or phone number. Collect only what you genuinely need to serve the order or answer the question. Store it carefully, limit staff access, and delete old records once you no longer need them.
 
 ## First-party data {#first-party-data}
 
-First-party data is information people give your business directly, like their own order history.
+First-party data is information people give your business directly, such as order history, booking preferences, or newsletter signups. Because it comes straight from real customers, it stays accurate and does not depend on outside tracking networks.
 
 ## Cookie {#cookie}
 
-A cookie is a small file a website stores in your browser, for example to remember a basket.
+A cookie is a small file a website stores in a visitor's browser. A site uses cookies to remember useful details between clicks, such as items placed in a shopping cart, a chosen language, or a signed-in session.
 
 ## Third-party cookie {#third-party-cookie}
 
-A third-party cookie is set by a site other than the one you are visiting, often for advertising. Safari and Firefox limit them by default. In 2025 Google said Chrome would keep leaving the choice to users.
-
-## Misleading claim {#misleading-claim}
-
-A misleading claim is a statement likely to give buyers a false idea, such as "free" with hidden charges. Be ready to show evidence for what you say.
-
-## FTC {#ftc}
-
-FTC stands for the Federal Trade Commission, a United States agency that protects buyers. Its rule against fake reviews took effect in October 2024. Other countries have their own agencies.
-
-## CAN-SPAM {#can-spam}
-
-CAN-SPAM is the United States law for commercial email. Among other things, each message needs a valid physical postal address (a registered post office box counts) and a way to opt out, and you must honour an opt-out within 10 business days.
-
-## CASL {#casl}
-
-CASL is Canada's anti-spam law. In general you need consent, must say who you are and must offer a way to unsubscribe.
-
-## GDPR {#gdpr}
-
-GDPR is the European Union's data protection law, and the United Kingdom has its own version. It applies to small businesses too. Consent must be freely given, specific, informed and unambiguous, and people can object to direct marketing at any time.
+A third-party cookie is set by a different domain than the one a visitor is reading, most often for ad tracking across websites. Browsers such as Safari and Firefox block them by default. Chrome leaves the choice with users, so relying on third-party cookies gives weaker data over time.
 
 ## A worked example
 
-A bakery starts an email newsletter.
+A neighbourhood bakery launches a weekly menu email.
 
-1. A box on the order form says "Send me the weekly menu" and is left unticked. People who tick it have agreed.
-2. Every email ends with a one-click unsubscribe link.
-3. "Baked this morning" is used only for bread baked that morning.
-4. A customer quoted in the email was asked first, and a free loaf given for a post is disclosed.
-5. The form asks for an email address, not a birth date, because the menu does not need one.
+1. The checkout page shows an unticked box reading "Email me the weekly menu."
+2. Only buyers who tick the box are added to the mailing list.
+3. The form asks for an email address, not a birth date or home address.
+4. A simple cookie keeps croissants inside the online basket until checkout finishes.
+5. Every quarter, the owner deletes old draft spreadsheets of expired customer enquiries.
 
 ## Where people go wrong
 
-A common slip is assuming small businesses are too small for privacy rules. Many laws apply whatever your size. This course is study help, not legal advice, so check the rules where your customers live.
+Many small owners assume privacy duties apply only to huge corporations. In practice, rules about consent, browser cookies, and personal data cover small shops too. This lesson is study help, not legal advice, so check what applies where your buyers live.
+
+Another common mistake is hoarding details "just in case." Extra fields slow down signup forms and create bigger risks if a laptop or inbox is stolen.
 
 ## Putting it into practice
 
-Make a one page list of the personal information you hold: what it is, why you have it, where it is stored, who can open it and when you delete it. Most small businesses find something they no longer need, such as old spreadsheets of addresses. Delete it. Check which tools on your website set cookies and whether your visitors are told. When a customer asks what you hold about them or asks to be removed, respond promptly. Handling that well protects you and shows the person that your promises mean something.
+Write a short inventory of every place you hold customer details: your checkout app, email tool, booking calendar, and spreadsheets. Beside each item, note what you keep, why you need it, who can view it, and when you delete it. Delete anything with no active purpose right away.
 
-Train anyone who handles customer details, even briefly. They should know not to send lists by casual message, not to leave screens open and whom to tell if something is lost. Acting fast after a mistake limits the harm, and some laws require you to report it.
+Check which scripts on your website place cookies and inform visitors before non-essential tracking starts. When someone asks what data you hold or requests removal, respond quickly and confirm completion. Brief every helper who touches customer records never to forward lists through casual chat apps or leave unlocked screens unattended.
 
 ## Key points
 
-- Consent must be free and informed.
-- Protect and limit personal data.
-- Cookies and tracking are subject to browser and legal limits.
-- Never fake reviews or mislead.
+- Collect only necessary personal data and delete stale copies.
+- Ask for clear, freely given consent every time.
+- Build around first-party data that customers share directly.
+- Account for browser limits on third-party cookies.
